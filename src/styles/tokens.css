@@ -1,0 +1,154 @@
+/* Design tokens — Alfa Furniture Showroom («Салон-магазин Альфа»).
+   Warm architectural minimalism inspired by the TYSHA editorial system:
+   seven organic tones (Linen, Sand, Stone, Bronze, Moss, Olive, Ink)
+   calibrated across Daylight Linen (default) and Evening Walnut (dark) modes. */
+
+:root {
+	/* Raw organic palette constants */
+	--raw-linen: #f5f2ec;
+	--raw-sand: #e9e5dc;
+	--raw-stone: #c9c8bd;
+	--raw-bronze: #948264;
+	--raw-moss: #66685f;
+	--raw-olive: #3c3e34;
+	--raw-ink: #292b25;
+	--raw-espresso: #171814;
+
+	/* Semantic surfaces & text — Daylight Linen (default light theme) */
+	color-scheme: light;
+	--bg: #f5f2ec;
+	--bg-raised: #e9e5dc;
+	--bg-card: #ece8e0;
+	--bg-elevated: #faf8f4;
+	--bg-overlay: rgb(245 242 236 / 92%);
+
+	--fg: #292b25;
+	--fg-strong: #1c1d19;
+	--fg-dim: #46483f;
+	--muted: #5c5e55;
+	--muted-soft: #717369;
+
+	/* Hairlines & borders */
+	--line: #c9c8bd;
+	--line-strong: #a7a598;
+	--line-faint: rgb(41 43 37 / 10%);
+
+	/* Earthy bronze accent (WCAG AA on Linen/Sand) */
+	--accent: #948264;
+	--accent-hover: #7e6d51;
+	--accent-text: #726146;
+	--accent-ink: #f5f2ec;
+	--accent-soft: rgb(148 130 100 / 14%);
+
+	/* Primary interactive fills (Ink on light, Linen on dark) */
+	--btn-bg: #292b25;
+	--btn-bg-hover: #3c3e34;
+	--btn-fg: #f5f2ec;
+
+	/* Architectural Olive showcase surface (consistent across themes) */
+	--olive-bg: #3c3e34;
+	--olive-fg: #f5f2ec;
+	--olive-muted: #c9c8bd;
+	--olive-line: rgb(245 242 236 / 20%);
+
+	/* Status tones (earthy, muted, never neon) */
+	--status-ok: #465d41;
+	--status-ok-bg: rgb(70 93 65 / 12%);
+	--status-warn: #806332;
+	--status-warn-bg: rgb(148 130 100 / 16%);
+	--status-danger: #8b3e33;
+	--status-danger-bg: rgb(139 62 51 / 12%);
+
+	/* Image frame & backdrop */
+	--media-bg: #e9e5dc;
+	--backdrop: rgb(25 26 22 / 58%);
+	--scrollbar-thumb: #b4b2a5;
+	--scrollbar-track: #e9e5dc;
+
+	/* Typography — Cormorant Garamond (editorial serif) + Manrope (geometric sans) */
+	--font-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+	--font-sans: var(--font-manrope), 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+	--fs-hero: clamp(2.75rem, 6.2vw, 5.25rem);
+	--fs-h1: clamp(2.35rem, 4.6vw, 4rem);
+	--fs-h2: clamp(1.85rem, 3.4vw, 3rem);
+	--fs-h3: clamp(1.35rem, 2vw, 1.75rem);
+	--fs-lead: clamp(1.05rem, 1.35vw, 1.25rem);
+	--fs-body: 0.96875rem;
+	--fs-small: 0.875rem;
+	--fs-xs: 0.78125rem;
+	--fs-eyebrow: 0.6875rem;
+
+	/* Layout — 12-column 1440px architectural grid */
+	--container: 1440px;
+	--container-narrow: 1120px;
+	--gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+	--section-y: clamp(4.5rem, 8vw, 7.5rem);
+	--header-h: 4.75rem;
+
+	/* Radii — architectural 0px default; soft radius only on hero cards & circular pills */
+	--radius-none: 0px;
+	--radius-card: 14px;
+	--radius-pill: 9999px;
+
+	/* Motion */
+	--ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+	--ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+	--dur-fast: 180ms;
+	--dur: 360ms;
+	--dur-slow: 720ms;
+
+	/* Z-index scale */
+	--z-base: 0;
+	--z-raised: 10;
+	--z-header: 100;
+	--z-drawer: 200;
+	--z-modal: 300;
+}
+
+/* Evening Walnut — Dark theme */
+[data-theme='dark'] {
+	color-scheme: dark;
+	--bg: #171814;
+	--bg-raised: #21231d;
+	--bg-card: #252721;
+	--bg-elevated: #2c2e27;
+	--bg-overlay: rgb(23 24 20 / 92%);
+
+	--fg: #f5f2ec;
+	--fg-strong: #faf8f4;
+	--fg-dim: #d4d1c8;
+	--muted: #a4a69c;
+	--muted-soft: #85877e;
+
+	--line: #3a3d33;
+	--line-strong: #53564b;
+	--line-faint: rgb(245 242 236 / 9%);
+
+	--accent: #b5a180;
+	--accent-hover: #cbb899;
+	--accent-text: #cab798;
+	--accent-ink: #171814;
+	--accent-soft: rgb(181 161 128 / 16%);
+
+	--btn-bg: #f5f2ec;
+	--btn-bg-hover: #e9e5dc;
+	--btn-fg: #1c1d19;
+
+	--olive-bg: #2a2c24;
+	--olive-fg: #f5f2ec;
+	--olive-muted: #c9c8bd;
+	--olive-line: rgb(245 242 236 / 16%);
+
+	--status-ok: #96b88e;
+	--status-ok-bg: rgb(150 184 142 / 14%);
+	--status-warn: #d4ba8b;
+	--status-warn-bg: rgb(212 186 139 / 14%);
+	--status-danger: #e09186;
+	--status-danger-bg: rgb(224 145 134 / 14%);
+
+	--media-bg: #252721;
+	--backdrop: rgb(8 9 7 / 74%);
+	--scrollbar-thumb: #46493e;
+	--scrollbar-track: #171814;
+}

@@ -1,0 +1,197 @@
+/* Shared editorial UI primitives — sharp architectural lines, hairline borders, tactile states. */
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.625rem;
+	min-height: 3rem;
+	padding: 0.75rem 1.75rem;
+	border: 1px solid transparent;
+	border-radius: var(--radius-none);
+	font-size: var(--fs-xs);
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	white-space: nowrap;
+	transition:
+		background-color var(--dur-fast) var(--ease-out),
+		border-color var(--dur-fast) var(--ease-out),
+		color var(--dur-fast) var(--ease-out),
+		opacity var(--dur-fast) var(--ease-out);
+}
+
+.btn:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+.btn--primary {
+	background: var(--btn-bg);
+	color: var(--btn-fg);
+	border-color: var(--btn-bg);
+}
+
+.btn--primary:hover:not(:disabled) {
+	background: var(--btn-bg-hover);
+	border-color: var(--btn-bg-hover);
+}
+
+.btn--linen {
+	background: var(--raw-linen);
+	color: var(--raw-ink);
+	border-color: var(--raw-linen);
+}
+
+.btn--linen:hover:not(:disabled) {
+	background: var(--raw-sand);
+	border-color: var(--raw-sand);
+}
+
+.btn--outline {
+	background: transparent;
+	color: var(--fg);
+	border-color: var(--line-strong);
+}
+
+.btn--outline:hover:not(:disabled) {
+	border-color: var(--fg);
+	background: var(--bg-raised);
+}
+
+.btn--ghost {
+	padding-inline: 0;
+	min-height: auto;
+	background: transparent;
+	color: var(--fg);
+	border-color: transparent;
+}
+
+.btn--ghost:hover:not(:disabled) {
+	color: var(--accent-text);
+}
+
+.btn--danger {
+	background: transparent;
+	color: var(--status-danger);
+	border-color: var(--status-danger);
+}
+
+.btn--danger:hover:not(:disabled) {
+	background: var(--status-danger-bg);
+}
+
+.btn--small {
+	min-height: 2.35rem;
+	padding: 0.45rem 1.1rem;
+	font-size: 0.72rem;
+}
+
+.btn--full {
+	width: 100%;
+}
+
+/* Text link with trailing arrow */
+.arrow-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75rem;
+	font-size: var(--fs-small);
+	font-weight: 400;
+	color: var(--fg);
+	border-bottom: 1px solid transparent;
+	padding-bottom: 0.2rem;
+	transition:
+		color var(--dur-fast) ease,
+		border-color var(--dur-fast) ease;
+}
+
+.arrow-link:hover {
+	color: var(--accent-text);
+	border-bottom-color: var(--accent-text);
+}
+
+/* Form fields */
+.field {
+	width: 100%;
+	min-height: 2.85rem;
+	padding: 0.65rem 0.9rem;
+	background: var(--bg-elevated);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-none);
+	color: var(--fg);
+	font-size: var(--fs-small);
+	transition:
+		border-color var(--dur-fast) ease,
+		background-color var(--dur-fast) ease;
+}
+
+.field:hover {
+	border-color: var(--line-strong);
+}
+
+.field:focus {
+	outline: none;
+	border-color: var(--fg);
+}
+
+textarea.field {
+	min-height: 6.5rem;
+	resize: vertical;
+}
+
+.field-label {
+	display: block;
+	margin-bottom: 0.4rem;
+	font-size: var(--fs-eyebrow);
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--muted);
+}
+
+/* Status pills */
+.badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	padding: 0.22rem 0.6rem;
+	font-size: 0.6875rem;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	border: 1px solid var(--line);
+	color: var(--muted);
+}
+
+.badge--ok {
+	color: var(--status-ok);
+	background: var(--status-ok-bg);
+	border-color: transparent;
+}
+
+.badge--warn {
+	color: var(--status-warn);
+	background: var(--status-warn-bg);
+	border-color: transparent;
+}
+
+.badge--danger {
+	color: var(--status-danger);
+	background: var(--status-danger-bg);
+	border-color: transparent;
+}
+
+/* Editorial breadcrumb */
+.breadcrumb {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+	font-size: var(--fs-xs);
+	color: var(--muted);
+}
+
+.breadcrumb a:hover {
+	color: var(--fg);
+}
