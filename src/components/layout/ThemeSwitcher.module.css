@@ -1,0 +1,45 @@
+.button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	min-height: 2rem;
+	padding: 0.25rem 0.6rem;
+	border: 1px solid var(--line);
+	color: var(--fg);
+	font-size: 0.72rem;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	transition:
+		border-color var(--dur-fast) ease,
+		color var(--dur-fast) ease,
+		background-color var(--dur-fast) ease;
+}
+
+.button:hover {
+	border-color: var(--fg);
+}
+
+.compact {
+	padding: 0.25rem 0.45rem;
+}
+
+.inverted {
+	color: var(--raw-linen);
+	border-color: rgb(245 242 236 / 32%);
+}
+
+.inverted:hover {
+	border-color: var(--raw-linen);
+	background: rgb(245 242 236 / 10%);
+}
+
+.label {
+	line-height: 1;
+}
+
+@media (max-width: 1120px) {
+	.label {
+		display: none;
+	}
+}

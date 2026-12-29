@@ -1,0 +1,385 @@
+.wrap {
+	display: flex;
+	flex-direction: column;
+	gap: 1.75rem;
+}
+
+.headerRow {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 1.5rem;
+}
+
+.title {
+	font-size: var(--fs-h1);
+	margin-top: 0.4rem;
+	margin-bottom: 0.4rem;
+}
+
+.headerBtns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.modeBanner {
+	padding: 1rem 1.25rem;
+	background: var(--bg-raised);
+	border: 1px solid var(--line);
+	border-left: 3px solid var(--accent);
+}
+
+.modeTop {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	font-size: var(--fs-small);
+}
+
+.modeHint {
+	margin-top: 0.45rem;
+	font-size: var(--fs-xs);
+	color: var(--muted);
+}
+
+.toast {
+	padding: 0.85rem 1.15rem;
+	background: var(--status-ok-bg);
+	color: var(--status-ok);
+	border: 1px solid var(--status-ok);
+	font-size: var(--fs-small);
+}
+
+.errorBanner,
+.errorText {
+	padding: 0.85rem 1.15rem;
+	background: var(--status-danger-bg);
+	color: var(--status-danger);
+	border: 1px solid var(--status-danger);
+	font-size: var(--fs-small);
+}
+
+.statsGrid {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: 1px;
+	background: var(--line);
+	border: 1px solid var(--line);
+}
+
+.statCard {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+	padding: 1.2rem 1.25rem;
+	background: var(--bg);
+}
+
+.statCard strong {
+	font-family: var(--font-serif);
+	font-size: 2rem;
+	font-weight: 400;
+	line-height: 1.1;
+	color: var(--fg-strong);
+}
+
+.toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.toolbarSearch {
+	display: grid;
+	grid-template-columns: minmax(220px, 320px) minmax(180px, 240px);
+	gap: 0.75rem;
+}
+
+.toolbarActions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.tableWrap {
+	width: 100%;
+	overflow-x: auto;
+	border: 1px solid var(--line);
+	background: var(--bg);
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 880px;
+}
+
+.table th {
+	text-align: left;
+	padding: 0.85rem 1rem;
+	font-size: var(--fs-eyebrow);
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--muted);
+	background: var(--bg-raised);
+	border-bottom: 1px solid var(--line);
+}
+
+.table td {
+	padding: 0.85rem 1rem;
+	border-bottom: 1px solid var(--line-faint);
+	vertical-align: middle;
+	font-size: var(--fs-small);
+}
+
+.productCell {
+	display: flex;
+	align-items: center;
+	gap: 0.85rem;
+}
+
+.thumb {
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	background: var(--media-bg);
+	flex-shrink: 0;
+}
+
+.productName {
+	font-weight: 500;
+	color: var(--fg-strong);
+}
+
+.productMeta {
+	font-size: 0.75rem;
+	color: var(--muted);
+	margin-top: 0.15rem;
+}
+
+.catCell {
+	color: var(--muted);
+	font-size: var(--fs-xs);
+}
+
+.inlineNum {
+	width: 104px;
+	padding: 0.4rem 0.55rem;
+	background: var(--bg-elevated);
+	border: 1px solid var(--line);
+	font-size: var(--fs-small);
+}
+
+.inlineSelect {
+	padding: 0.4rem 0.55rem;
+	background: var(--bg-elevated);
+	border: 1px solid var(--line);
+	font-size: var(--fs-xs);
+}
+
+.centerCell {
+	text-align: center;
+}
+
+.rowActions {
+	display: flex;
+	gap: 0.75rem;
+}
+
+.actionLink {
+	font-size: var(--fs-xs);
+	color: var(--fg);
+	border-bottom: 1px solid var(--line);
+	padding-bottom: 1px;
+}
+
+.actionLink:hover {
+	color: var(--accent-text);
+	border-bottom-color: var(--accent-text);
+}
+
+.actionDanger {
+	color: var(--status-danger);
+	border-bottom-color: transparent;
+}
+
+/* Login box */
+.loginBox {
+	max-width: 440px;
+	margin: 3rem auto;
+	padding: 2.25rem;
+	background: var(--bg-raised);
+	border: 1px solid var(--line);
+}
+
+.loginTitle {
+	font-size: 2.15rem;
+	margin-block: 0.5rem;
+}
+
+.loginForm {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	margin-top: 1.5rem;
+}
+
+/* Modals */
+.modalBackdrop {
+	position: fixed;
+	inset: 0;
+	z-index: var(--z-modal);
+	background: var(--backdrop);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1.5rem;
+}
+
+.modalPanel,
+.bulkPanel {
+	width: 100%;
+	max-width: 820px;
+	max-height: 90dvh;
+	overflow-y: auto;
+	background: var(--bg);
+	border: 1px solid var(--line);
+	padding: 2rem;
+}
+
+.bulkPanel {
+	max-width: 560px;
+}
+
+.modalHeader {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-bottom: 1rem;
+	margin-bottom: 1.25rem;
+	border-bottom: 1px solid var(--line);
+}
+
+.modalHeader h2 {
+	font-size: 1.9rem;
+}
+
+.iconClose {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	border: 1px solid var(--line);
+}
+
+.editorForm {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.editorSection {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	padding-bottom: 1.25rem;
+	border-bottom: 1px solid var(--line);
+}
+
+.photoGrid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.85rem;
+}
+
+.photoCard {
+	width: 120px;
+	border: 1px solid var(--line);
+	background: var(--bg-raised);
+}
+
+.photoPreview {
+	width: 100%;
+	height: 96px;
+	object-fit: cover;
+}
+
+.photoActions {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 0.4rem;
+	font-size: 0.7rem;
+}
+
+.photoActions button {
+	text-align: left;
+	color: var(--muted);
+}
+
+.photoActions button:hover {
+	color: var(--fg);
+}
+
+.uploadRow {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.urlAdd {
+	display: flex;
+	flex: 1;
+	min-width: 240px;
+	gap: 0.5rem;
+}
+
+.editorGrid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.span2 {
+	grid-column: 1 / -1;
+}
+
+.checkboxRow {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.55rem;
+	font-size: var(--fs-small);
+	cursor: pointer;
+}
+
+.modalFoot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--line);
+}
+
+@media (max-width: 960px) {
+	.statsGrid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.toolbarSearch,
+	.editorGrid {
+		grid-template-columns: 1fr;
+	}
+}
