@@ -2,10 +2,12 @@
 
 ## Repository & Hosting
 
-- **Standalone repository:** `https://github.com/kuzminklk/furniture` (default branch `main`)
+- **Standalone repository:** `https://github.com/kuzminklk/furniture` (public, default branch `main`, repo ID `1517273159`)
 - **Monorepo submodule path:** `web/furniture` inside `kuzminklk/artificial-intelligence` (propagating up to `kuzminklk/computer-science`)
-- **Vercel scope / team:** `kuzminklk-projects`
-- **Framework preset:** Next.js (`./` root directory, `pnpm install`, `pnpm build`, Node.js 24.x)
+- **Vercel scope / team:** `kuzminklk-projects` (`team_eKHdlzyIpIXyna81thEhuUi0`)
+- **Vercel project:** `furniture` (`prj_2YSZdvd0NWU7EXOIK4i9PZkxR63g`, framework Next.js, Node 26.x, `ssoProtection: preview`)
+- **Production URLs:** <https://furniture-six-azure.vercel.app> (primary), <https://furniture-kuzminklk-projects.vercel.app>
+- **Initial verified deployment:** `dpl_7TSbQhAVoYRY8sasV7M5t3b7pP62` (`READY`, HTTP `200` verified across `/ru`, `/be`, `/en`, `/ru/catalog`, `/ru/admin`, `/sitemap.xml`, `/robots.txt`, `/api/cms/catalog`)
 
 ## Environment Variables (Optional — Zero-Config Demo Works Without Them)
 

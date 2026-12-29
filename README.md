@@ -118,7 +118,9 @@ python3 scripts/generate-og.py
 
 ### Visit
 
-Repository: `https://github.com/kuzminklk/furniture` (see [docs/ops/vercel-deployment.md](docs/ops/vercel-deployment.md) for Vercel deployment and CMS environment setup).
+Production: [https://furniture-six-azure.vercel.app](https://furniture-six-azure.vercel.app) ([https://furniture-kuzminklk-projects.vercel.app](https://furniture-kuzminklk-projects.vercel.app))
+
+Repository: [https://github.com/kuzminklk/furniture](https://github.com/kuzminklk/furniture) (Vercel project `furniture`, team `kuzminklk-projects`, connected to `main` for automatic deployments; see [docs/ops/vercel-deployment.md](docs/ops/vercel-deployment.md)).
 
 ### Clone
 
