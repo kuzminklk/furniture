@@ -1,0 +1,537 @@
+{
+	"meta": {
+		"siteName": "Alfa — Furniture Showroom in Volkovysk",
+		"shortName": "alfa",
+		"title": "Alfa Furniture Showroom — Sofas, Modular Suites & Kitchens in Volkovysk",
+		"description": "Cabinet, upholstered and bespoke kitchen furniture in Volkovysk, Belarus. Official BRW brand section, 14 partner factories, Halva & Karta Pokupok instalments and transparent BYN pricing.",
+		"keywords": "furniture Volkovysk, Alfa showroom Belarus, BRW Black Red White Volkovysk, sofas Belarus, bespoke kitchens Volkovysk"
+	},
+	"a11y": {
+		"skipToContent": "Skip to content",
+		"mainNav": "Primary navigation",
+		"languageSwitcher": "Language selector",
+		"themeSwitcher": "Theme toggle",
+		"themeLight": "Light",
+		"themeDark": "Dark",
+		"switchToDark": "Switch to dark theme",
+		"switchToLight": "Switch to light theme",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"search": "Search catalogue",
+		"cart": "Shopping bag",
+		"cms": "Supply CMS"
+	},
+	"nav": {
+		"home": "Home",
+		"catalog": "Catalogue",
+		"interiors": "Interiors",
+		"about": "About",
+		"journal": "Journal",
+		"contacts": "Contacts",
+		"cart": "Bag",
+		"admin": "Supply CMS",
+		"privacy": "Privacy",
+		"credits": "Credits"
+	},
+	"common": {
+		"brand": "alfa",
+		"brandFull": "Alfa Furniture Showroom",
+		"city": "Volkovysk",
+		"address": "6 Sovetskaya St., Volkovysk, Belarus",
+		"legalEntity": "Merkury PTUE, UNP 500042786",
+		"hoursWeekdays": "Mon–Fri: 10:00–19:00",
+		"hoursWeekend": "Sat–Sun: 10:00–16:00",
+		"priceFrom": "from {price}",
+		"installmentHint": "0% instalments up to 4 mo — from {monthly}/mo",
+		"inStock": "In stock",
+		"madeToOrder": "Made to order",
+		"outOfStock": "Out of stock",
+		"leadTime": "Lead time: up to {days} days",
+		"viewCatalog": "Browse catalogue",
+		"viewAll": "All products",
+		"backToCatalog": "Back to catalogue",
+		"backHome": "Back to home",
+		"moreDetails": "Details",
+		"addToCart": "Add to bag",
+		"addedToCart": "Added to bag",
+		"orderSamples": "View fabric samples in showroom",
+		"studioCredit": "Design & engineering by Digital Belarus"
+	},
+	"categories": {
+		"all": "All pieces",
+		"sofas": "Sofas & Soft Seating",
+		"armchairs-chairs": "Armchairs & Chairs",
+		"bedrooms": "Bedrooms & Beds",
+		"living-rooms": "Living Rooms & Modular",
+		"kitchens": "Kitchens & Dining",
+		"wardrobes-hallways": "Wardrobes & Hallways",
+		"lighting-decor": "Lighting & Decor"
+	},
+	"materials": {
+		"fabric": "Fabric & Velour",
+		"wood": "Solid Timber",
+		"ldsp_mdf": "Laminate & MDF",
+		"spring_block": "Pocket Springs",
+		"eco_leather": "Eco-leather",
+		"metal_glass": "Metal & Glass"
+	},
+	"home": {
+		"hero": {
+			"eyebrow": "Alfa Furniture Showroom · Volkovysk · 6 Sovetskaya St.",
+			"title": "Quiet forms for",
+			"titleItalic": "a calm home",
+			"subtitle": "Cabinet, upholstered and custom kitchen furniture from 14 partner manufacturers, an official BRW section and transparent BYN pricing.",
+			"cta": "Explore collection",
+			"secondaryCta": "Book a kitchen design"
+		},
+		"arrivals": {
+			"eyebrow": "01 / Showroom selection",
+			"title": "New arrivals & favourites",
+			"microEyebrow": "Zero-step transparency",
+			"microCopy": "Exact dimensions, sleeping mechanisms and current BYN prices sit directly alongside every piece — no hidden enquiries.",
+			"allLink": "Explore full catalogue"
+		},
+		"materials": {
+			"eyebrow": "02 / Closer to materials",
+			"title": "Beauty you",
+			"titleItalic": "feel by touch.",
+			"body": "Natural walnut and oak grain. Tactile velour and bouclé weaves. Durable AlbiCo facades and pocket-spring cores crafted for daily life.",
+			"cta": "Choose materials for your furniture",
+			"caption": "Quiet details. Lasting sense of home.",
+			"swatches": [
+				{
+					"name": "Walnut & Oak",
+					"note": "Conifer timber frames, BRW wood-grain fronts and warm veneer"
+				},
+				{
+					"name": "Bouclé & Velour",
+					"note": "Hard-wearing upholstery swatches available in our showroom"
+				},
+				{
+					"name": "Stone & MDF",
+					"note": "Travertine-tone worktops, HPL laminates and AlbiCo gloss panels"
+				},
+				{
+					"name": "Natural Linen",
+					"note": "Calm, breathable pale textures for lounges and bedrooms"
+				}
+			]
+		},
+		"categoryIndex": {
+			"eyebrow": "03 / Showroom departments",
+			"statement": "Tactility and quiet order — the foundation of home.",
+			"featuredEyebrow": "Official Brand Section",
+			"featuredTitle": "BRW Koen Collection",
+			"featuredSub": "Living Rooms / Dining / Modular Systems",
+			"pickLabel": "Select a category",
+			"allCatalog": "Open full catalogue"
+		},
+		"lookbook": {
+			"eyebrow": "04 / Interior No. 01 · Living Room",
+			"title": "A living room for",
+			"titleItalic": "long evenings.",
+			"cta": "Explore interiors",
+			"barEyebrow": "Living room curation",
+			"barTitle": "Three forms. One mood.",
+			"hotspotHint": "Tap any «+» marker to inspect a piece in the room"
+		},
+		"triptych": {
+			"eyebrow": "05 / Softness. Light. Order.",
+			"title": "Details that",
+			"titleItalic": "shape the room.",
+			"cards": [
+				{
+					"index": "01",
+					"title": "Soft silhouettes",
+					"subtitle": "Pocket-spring sofas and daily sleeper mechanisms tailored to your room",
+					"href": "/catalog?category=sofas"
+				},
+				{
+					"index": "02",
+					"title": "Restful sleep",
+					"subtitle": "Lift-up storage beds paired with Belarusian EOS orthopaedic mattresses",
+					"href": "/catalog?category=bedrooms"
+				},
+				{
+					"index": "03",
+					"title": "Bespoke kitchens",
+					"subtitle": "Personal kitchen and cabinetry layout planning directly in our showroom",
+					"href": "/catalog?category=kitchens"
+				}
+			]
+		},
+		"partners": {
+			"eyebrow": "06 / Partner factories & instalments",
+			"title": "14 trusted factories",
+			"titleItalic": "and honest terms.",
+			"body": "Alfa Showroom hosts an official Black Red White (BRW) section alongside leading Belarusian and regional furniture makers, with 0% instalments via Halva and Karta Pokupok.",
+			"installments": [
+				{
+					"title": "Halva MIX",
+					"term": "2 months",
+					"note": "0% instalments across the full showroom catalogue"
+				},
+				{
+					"title": "Halva MAX",
+					"term": "4 months",
+					"note": "Equal monthly instalments with zero down payment"
+				},
+				{
+					"title": "Karta Pokupok",
+					"term": "4 months",
+					"note": "Belgazprombank — interest-free partner since 2016"
+				}
+			],
+			"aboutLink": "About showroom & warranty"
+		},
+		"journal": {
+			"eyebrow": "07 / Showroom journal",
+			"title": "Details of home.",
+			"allLink": "All articles & care guides",
+			"minRead": "{minutes} min read"
+		}
+	},
+	"catalog": {
+		"title": "Furniture Catalogue",
+		"subtitle": "Current pieces from Alfa Furniture Showroom with exact dimensions, materials and BYN prices.",
+		"filters": "Filters",
+		"resetFilters": "Reset",
+		"searchPlaceholder": "Search by name, SKU, brand...",
+		"itemsCount": "Pieces: {count}",
+		"sortLabel": "Sort by",
+		"sortFeatured": "Recommended",
+		"sortPriceAsc": "Price: low to high",
+		"sortPriceDesc": "Price: high to low",
+		"sortNewest": "Recently updated",
+		"filterCategory": "Category",
+		"filterMaterial": "Material",
+		"filterBrand": "Manufacturer",
+		"filterPrice": "Price, BYN",
+		"priceMin": "min",
+		"priceMax": "max",
+		"filterAvailability": "Availability",
+		"allBrands": "All factories",
+		"allAvailability": "Any availability",
+		"emptyTitle": "No pieces match these filters",
+		"emptyBody": "Try widening the price range or clearing filters — custom made-to-order options are also available in our showroom.",
+		"showResults": "Show pieces ({count})",
+		"prevPage": "Previous",
+		"nextPage": "Next",
+		"pageStatus": "Page {page} of {total}",
+		"cmsDemoActive": "Live preview of Supply CMS edits active",
+		"cmsResetDemo": "Reset preview",
+		"manageInCms": "Manage supply in CMS"
+	},
+	"product": {
+		"collectionEyebrow": "{collection} Collection",
+		"brandEyebrow": "Made by {brand}",
+		"skuLabel": "SKU",
+		"finishLabel": "Upholstery / finish",
+		"aboutEyebrow": "About this piece",
+		"aboutTitle": "Considered down to the details.",
+		"dimensionsTitle": "Dimensions & clearance",
+		"width": "width, cm",
+		"depth": "depth, cm",
+		"height": "height, cm",
+		"sleepingArea": "Sleeping area: {area} cm",
+		"weight": "Weight: {weight} kg",
+		"doorwayTip": "Check doorway, hallway and stairwell clearances before ordering.",
+		"materialsTitle": "Materials, mechanism & care",
+		"mechanismLabel": "Transformation mechanism",
+		"storageLabel": "Storage compartment",
+		"storageYes": "Includes built-in bedding storage box",
+		"storageNo": "Designed without an under-seat box",
+		"deliveryTitle": "Delivery, instalments & warranty",
+		"deliveryBullets": [
+			"Showroom collection from 6 Sovetskaya St., Volkovysk — 0 BYN.",
+			"Local delivery across Volkovysk — 25 BYN (free on orders from 1,500 BYN); Grodno region by arrangement.",
+			"0% instalments: Halva MIX (2 months), Halva MAX (4 months), Karta Pokupok (4 months).",
+			"Factory-defect replacement guarantee and in-store fabric consultation."
+		],
+		"relatedEyebrow": "Pairs well with",
+		"relatedTitle": "Complete the interior",
+		"editInCms": "Edit in Supply CMS"
+	},
+	"cart": {
+		"title": "Shopping bag",
+		"emptyTitle": "Your bag is empty",
+		"emptyBody": "Select pieces from the catalogue to see delivery costs and monthly 0% instalment estimates upfront.",
+		"summaryTitle": "Order summary",
+		"itemsSubtotal": "Pieces ({count})",
+		"deliveryEstimate": "Volkovysk delivery",
+		"deliveryFree": "Free",
+		"total": "Total",
+		"installmentNote": "With Karta Pokupok or Halva MAX (4 mo): approx. {monthly}/mo.",
+		"checkoutCta": "Proceed to order",
+		"continueShopping": "Continue browsing",
+		"remove": "Remove",
+		"suggestTitle": "You may also like"
+	},
+	"checkout": {
+		"title": "Order & showroom reservation",
+		"subtitle": "Your enquiry goes directly to our Volkovysk showroom consultants to confirm upholstery swatches, stock and delivery timing.",
+		"step1": "01 / Contact details",
+		"step2": "02 / Collection & delivery",
+		"step3": "03 / Payment method",
+		"name": "Full name",
+		"phone": "Phone number",
+		"email": "E-mail (optional)",
+		"city": "City / town",
+		"address": "Street, house, apartment",
+		"comment": "Order notes (corner orientation, preferred fabric, floor)",
+		"deliveryPickup": "Showroom collection",
+		"deliveryPickupDesc": "6 Sovetskaya St., Volkovysk · Mon–Fri 10:00–19:00, Sat–Sun 10:00–16:00",
+		"deliveryVolkovysk": "Delivery in Volkovysk",
+		"deliveryVolkovyskDesc": "Free on orders from 1,500 BYN, otherwise 25 BYN",
+		"deliveryRegion": "Delivery across Grodno Region",
+		"deliveryRegionDesc": "Indicative 45–75 BYN; exact slot confirmed by our consultant",
+		"payShowroom": "Card or cash at the showroom / on delivery",
+		"payHalva": "Halva 0% instalment card (MIX 2 mo / MAX 4 mo)",
+		"payKartaPokupok": "Belgazprombank Karta Pokupok (4 months 0%)",
+		"payInvoice": "Business bank transfer invoice (Merkury PTUE)",
+		"summaryTitle": "Your order",
+		"submit": "Confirm enquiry",
+		"submitting": "Sending...",
+		"errorRequired": "Please enter your name and contact phone number.",
+		"errorServer": "Could not send your enquiry right now. Please call us directly on +375 (1512) 5-10-47.",
+		"confirmEyebrow": "Enquiry received · {orderId}",
+		"confirmTitle": "Thank you for your enquiry.",
+		"confirmBody": "We have logged your selection. An Alfa Showroom consultant will contact you during opening hours to confirm fabrics and schedule.",
+		"whatNextTitle": "What happens next?",
+		"whatNext": [
+			"01 / A consultant checks showroom stock or factory production lead time",
+			"02 / We confirm upholstery swatches, facade finishes and payment or instalment terms",
+			"03 / We arrange convenient showroom collection or home delivery"
+		]
+	},
+	"interiors": {
+		"eyebrow": "Interior solutions",
+		"title": "Ready ensembles &",
+		"titleItalic": "bespoke kitchens.",
+		"intro": "Alfa Showroom features an official BRW modular display alongside personalised kitchen and cabinet design tailored to your room plan.",
+		"collectionsTitle": "Modular collections",
+		"collectionsIntro": "Compose living rooms, bedrooms and nurseries piece by piece with matching wardrobes, sideboards, display units and tables.",
+		"customTitle": "Bespoke kitchen & cabinet design",
+		"customBody": "We plan module layouts, worktops, splashbacks and MDF, HPL or AlbiCo facades around your exact room measurements.",
+		"customCta": "Book a consultation"
+	},
+	"about": {
+		"eyebrow": "About Alfa Showroom",
+		"title": "Furniture made to stay",
+		"titleItalic": "part of the family.",
+		"intro": "Merkury PTUE operates the Alfa Furniture Showroom in Volkovysk — uniting factory craftsmanship, modular BRW collections and personal budget-conscious consultation.",
+		"storyTitle": "Our approach",
+		"storyParagraphs": [
+			"We supply a wide range of cabinet, upholstered and kitchen furniture for homes and offices, complemented by contemporary lighting, mirrors and interior accents.",
+			"Our showroom hosts an official brand section of the international Black Red White (BRW) holding, making it straightforward to assemble cohesive rooms.",
+			"Consultants help design kitchens and cabinet furniture around your layout and family budget, backed by a factory-defect replacement guarantee."
+		],
+		"pillars": [
+			{
+				"index": "01",
+				"title": "Every room covered",
+				"body": "Living rooms, bedrooms, nurseries, bespoke kitchens, hallways, EOS mattresses and lighting."
+			},
+			{
+				"index": "02",
+				"title": "Factory craftsmanship",
+				"body": "Direct supply from 14 established factories across Belarus and partner markets."
+			},
+			{
+				"index": "03",
+				"title": "Defect replacement guarantee",
+				"body": "Official operation under Merkury PTUE (UNP 500042786) with attentive after-sale care."
+			},
+			{
+				"index": "04",
+				"title": "Honest prices & 0% plans",
+				"body": "Transparent BYN pricing plus interest-free Halva (2–4 mo) and Karta Pokupok (4 mo) plans."
+			}
+		],
+		"partnersTitle": "Our partner factories"
+	},
+	"journal": {
+		"eyebrow": "Journal & care guides",
+		"title": "Material care &",
+		"titleItalic": "buying guides.",
+		"intro": "Practical guides from our showroom on maintaining AlbiCo gloss panels, PVC-wrapped MDF and HPL plastic facades, plus current instalment terms.",
+		"backToJournal": "All journal articles",
+		"readArticle": "Read article"
+	},
+	"contacts": {
+		"eyebrow": "Showroom contacts",
+		"title": "Always in",
+		"titleItalic": "touch.",
+		"intro": "Visit our Volkovysk showroom to inspect upholstery swatches, facade samples and the BRW display, or send an enquiry for a custom kitchen layout.",
+		"showroomLabel": "Showroom address",
+		"phonesLabel": "Sales desk phones",
+		"hoursLabel": "Opening hours",
+		"emailLabel": "E-mail",
+		"legalLabel": "Legal details",
+		"socialsLabel": "Social channels",
+		"mapLink": "Open on Yandex Maps",
+		"formTitle": "Request a consultation or kitchen design",
+		"formIntro": "Tell us which room or piece you have in mind — we will call back during opening hours.",
+		"topicLabel": "Subject",
+		"topics": [
+			"Catalogue furniture enquiry",
+			"Bespoke kitchen design project",
+			"Check stock & upholstery swatches",
+			"0% instalments (Halva / Karta Pokupok)"
+		],
+		"messageLabel": "Message",
+		"messagePlaceholder": "Share the model name, rough room dimensions or a convenient time to call...",
+		"send": "Send enquiry",
+		"sending": "Sending...",
+		"sentTitle": "Enquiry received ({reference})",
+		"sentBody": "Thank you! An Alfa Showroom consultant will get in touch during opening hours."
+	},
+	"footer": {
+		"headlineSans": "ALWAYS IN",
+		"headlineItalic": "TOUCH",
+		"contactsHeading": "CONTACTS",
+		"catalogHeading": "ALFA FURNITURE SHOWROOM",
+		"cityLabel": "City",
+		"phoneLabel": "Showroom phones",
+		"showroomLabel": "Showroom",
+		"hoursLabel": "Opening hours",
+		"backToTop": "Back to top",
+		"tagline": "Furniture, kitchens, lighting & decor in Volkovysk."
+	},
+	"cms": {
+		"eyebrow": "Supply management",
+		"title": "Alfa Supply CMS",
+		"subtitle": "Update BYN prices, stock status, photos, sale badges and new arrivals directly from your browser.",
+		"modeGithub": "Server mode · GitHub + Vercel auto-deploy",
+		"modeLocal": "Local mode · writes directly to data/catalog.json",
+		"modeDemo": "Interactive demo mode · edits preview live in your browser",
+		"demoHint": "To persist edits globally in production, set GITHUB_TOKEN, GITHUB_REPO and CMS_ADMIN_PASSWORD in Vercel Environment Variables. You can test editing prices, uploading photos and exporting JSON/CSV right now.",
+		"loginTitle": "Sign in to Supply CMS",
+		"loginBody": "Enter the showroom administrator password to manage the catalogue.",
+		"passwordLabel": "Password",
+		"loginBtn": "Sign in",
+		"logoutBtn": "Sign out",
+		"invalidPassword": "Invalid password.",
+		"statsTotal": "Total pieces",
+		"statsInStock": "In stock",
+		"statsMadeToOrder": "Made to order",
+		"statsOnSale": "On sale",
+		"statsAvgPrice": "Average price",
+		"addProduct": "Add product",
+		"bulkPrice": "Bulk price update",
+		"exportJson": "Export JSON",
+		"exportCsv": "Export CSV",
+		"importJson": "Import JSON",
+		"resetDemo": "Reset demo edits",
+		"saveAll": "Save changes",
+		"saving": "Saving...",
+		"savedToast": "Catalogue changes saved.",
+		"savedDemoToast": "Saved in browser (demo mode) — live updates are already visible across the storefront.",
+		"searchPlaceholder": "Filter by name, SKU, factory...",
+		"colProduct": "Product",
+		"colCategory": "Category",
+		"colPrice": "Price, BYN",
+		"colOldPrice": "Compare at",
+		"colStatus": "Status",
+		"colFeatured": "Featured",
+		"colActions": "Actions",
+		"edit": "Edit",
+		"duplicate": "Duplicate",
+		"delete": "Delete",
+		"confirmDelete": "Remove “{name}” from the catalogue?",
+		"editorNew": "New product",
+		"editorEdit": "Edit product",
+		"close": "Close",
+		"saveProduct": "Apply to catalogue",
+		"cancel": "Cancel",
+		"photosHeading": "Product photos",
+		"uploadPhoto": "Upload photo (JPG / PNG / WebP)",
+		"uploading": "Uploading...",
+		"addPhotoUrl": "Or paste an image URL / local path",
+		"addUrlBtn": "Add URL",
+		"setCover": "Set as cover",
+		"removePhoto": "Remove",
+		"fieldNameRu": "Name (Russian, required)",
+		"fieldNameBe": "Name (Belarusian)",
+		"fieldNameEn": "Name (English)",
+		"fieldSku": "SKU",
+		"fieldSlug": "URL slug",
+		"fieldBrand": "Factory / brand",
+		"fieldCollection": "Collection",
+		"fieldCategory": "Category",
+		"fieldPrice": "Price (BYN)",
+		"fieldOldPrice": "Compare-at price (optional)",
+		"fieldPriceFrom": "Show “from” prefix",
+		"fieldAvailability": "Availability",
+		"fieldLeadTime": "Lead time (days)",
+		"fieldWidth": "Width (cm)",
+		"fieldDepth": "Depth (cm)",
+		"fieldHeight": "Height (cm)",
+		"fieldSleeping": "Sleeping area (e.g. 200 × 150)",
+		"fieldShortRu": "Short description (RU)",
+		"fieldDescRu": "Full description (RU)",
+		"fieldMaterialRu": "Materials summary (RU)",
+		"fieldCareRu": "Care instructions (RU)",
+		"fieldMechanismRu": "Mechanism (optional, RU)",
+		"bulkTitle": "Bulk price adjustment",
+		"bulkSubtitle": "Recalculate prices by percentage across a category or manufacturer when supplier price lists change.",
+		"bulkPercent": "Change, % (e.g. +5 or -10)",
+		"bulkRound": "Round to (BYN)",
+		"bulkApply": "Apply to matching pieces"
+	},
+	"privacy": {
+		"title": "Privacy Policy",
+		"updated": "Updated 30 December 2026",
+		"intro": "This policy explains how data is handled when you use the Alfa Furniture Showroom website (Merkury PTUE, UNP 500042786, 6 Sovetskaya St., Volkovysk).",
+		"sections": [
+			{
+				"title": "01 / Data you submit",
+				"body": "Browsing the catalogue collects no personal data. When you submit an order or consultation enquiry, you voluntarily share your name, phone number, optional e-mail, delivery address and furniture notes."
+			},
+			{
+				"title": "02 / Browser local storage",
+				"body": "This site uses no advertising trackers or third-party cookies. Your browser’s localStorage stores only your chosen colour theme (light/dark), shopping bag contents and—when trying Supply CMS in demo mode—your local preview edits."
+			},
+			{
+				"title": "03 / How contact details are used",
+				"body": "Contact details are used solely by Merkury PTUE consultants to confirm availability, pricing, upholstery swatches, 0% instalment options and delivery scheduling."
+			},
+			{
+				"title": "04 / Legal entity & contact",
+				"body": "Merkury PTUE, UNP 500042786, 231900, 6 Sovetskaya St., Volkovysk, Grodno Region, Belarus. Phones: +375 (1512) 5-10-47, +375 (1512) 9-70-16. E-mail: merkurvolk@bk.ru."
+			}
+		]
+	},
+	"credits": {
+		"title": "Imagery, Typefaces & Inspiration",
+		"intro": "Attribution and sources for the photography, typography and visual direction of the redesigned Alfa Furniture Showroom website.",
+		"items": [
+			{
+				"label": "Product & modular suite photography",
+				"body": "Original furniture photographs migrated from the existing Alfa Showroom website (mebel-alfa.by), converted to local WebP assets and studio-graded to harmonise with the Sand backdrop."
+			},
+			{
+				"label": "Editorial interior & material plates",
+				"body": "Bespoke living room, kitchen and material close-up imagery prepared specifically for the Alfa Showroom redesign and stored locally under public/images/editorial/."
+			},
+			{
+				"label": "Visual design inspiration",
+				"body": "Architectural editorial layout, warm seven-tone palette (Linen, Sand, Stone, Bronze, Moss, Olive, Ink), upfront pricing and open-by-default dimensions inspired by the TYSHA Furniture E-commerce UI/UX case study on Behance."
+			},
+			{
+				"label": "Typography",
+				"body": "Cormorant Garamond and Manrope (SIL Open Font License 1.1), supporting full Cyrillic, Belarusian characters (ў, і) and tabular figures."
+			},
+			{
+				"label": "Engineering & studio",
+				"body": "Built from scratch by Digital Belarus (digital-belarus.vercel.app) with Next.js 16, React 19, TypeScript and next-intl 4."
+			}
+		]
+	},
+	"notFound": {
+		"eyebrow": "404",
+		"title": "Page not found",
+		"body": "This model may have been retired or the link has changed. Return to our current showroom catalogue.",
+		"cta": "Browse catalogue"
+	}
+}

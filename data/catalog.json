@@ -1,0 +1,1584 @@
+{
+	"version": 1,
+	"updatedAt": "2026-12-30T00:00:00.000Z",
+	"products": [
+		{
+			"id": "alfa-001",
+			"slug": "divan-krovat-uglovoj-emiliya-2",
+			"sku": "ALF-001",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"collection": "Эмилия",
+			"name": {
+				"ru": "Угловой диван-кровать Эмилия-2",
+				"be": "Вуглавы дыван-ложак Эмілія-2",
+				"en": "Emiliya-2 Corner Sofa Bed"
+			},
+			"shortDescription": {
+				"ru": "Просторный угловой диван с независимым пружинным блоком, регулируемым наклоном спинки и бельевым коробом.",
+				"be": "Прасторны вуглавы дыван з незалежным спружынным блокам, рэгуляваным нахілам спінкі і скрыняй для бялізны.",
+				"en": "Spacious corner sofa bed with pocket-spring seating, adjustable backrest angle and integrated storage compartment."
+			},
+			"description": {
+				"ru": "Диван-кровать угловой Эмилия-2 — модель с расширенным дополнительным сектором по длине и полноценным двуспальным местом. Сиденье выполнено на основе независимого пружинного блока. В угловой части предусмотрена вместительная ёмкость для постельных принадлежностей. Подушки спинки оснащены механизмом изменения угла наклона. Комплектуется тремя декоративными подушками; возможна сборка на левый или правый угол в выбранной ткани.",
+				"be": "Дыван-ложак вуглавы Эмілія-2 — мадэль з дадатковым сектарам па даўжыні і паўнавартасным двухспальным месцам. Сядзенне выканана на аснове незалежнага спружыннага блока. У вуглавой частцы прадугледжана ёмістасць для пасцельнай бялізны. Падушкі спінкі маюць механізм рэгулявання вугла нахілу. У камплекце тры дэкаратыўныя падушкі; магчымы левы або правы вугал.",
+				"en": "The Emiliya-2 corner sofa bed adds an extended seating module and unfolds into a full double bed via a reliable dolphin mechanism. Pocket-spring cushions deliver balanced daily support, backrest cushions adjust in tilt, and a generous corner box stores bedding. Includes three decorative cushions and configurable left or right orientation."
+			},
+			"priceByn": 3628,
+			"availability": "made_to_order",
+			"leadTimeDays": 21,
+			"featured": true,
+			"heroQuickPick": true,
+			"gridSpan": 2,
+			"images": ["/images/products/emiliya-2.webp"],
+			"dimensions": {
+				"widthCm": 295,
+				"depthCm": 175,
+				"heightCm": 92,
+				"sleepingAreaCm": "235 × 145"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Велюр / рогожка, независимый пружинный блок, хвойный брус",
+				"be": "Велюр / рагожка, незалежны спружынны блок, хвойны брус",
+				"en": "Velour or woven upholstery, pocket-spring unit, conifer wood frame"
+			},
+			"careNote": {
+				"ru": "Регулярная сухая чистка мягкой насадкой пылесоса; локальные пятна удаляйте слабым мыльным раствором без отбеливателей.",
+				"be": "Рэгулярная сухая чыстка мяккай насадкай пыласоса; лакальныя плямы выдаляйце слабым мыльным растворам без адбельвальнікаў.",
+				"en": "Vacuum gently with a soft upholstery attachment; blot spills with mild soapy water without bleach."
+			},
+			"mechanism": {
+				"ru": "Дельфин (выкатная платформа)",
+				"be": "Дэльфін (выкатная платформа)",
+				"en": "Dolphin pull-out mechanism"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "sand-velour",
+					"hex": "#C8BFB0",
+					"name": {"ru": "Песочный велюр", "be": "Пясочны велюр", "en": "Sand velour"}
+				},
+				{
+					"id": "olive-chenille",
+					"hex": "#5E6355",
+					"name": {
+						"ru": "Оливковый шенилл",
+						"be": "Аліўкавы шэніл",
+						"en": "Olive chenille"
+					}
+				},
+				{
+					"id": "graphite-weave",
+					"hex": "#454643",
+					"name": {
+						"ru": "Графитовая рогожка",
+						"be": "Графітавая рагожка",
+						"en": "Graphite weave"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-002",
+			"slug": "divan-krovat-ester",
+			"sku": "ALF-002",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"collection": "Классика",
+			"name": {
+				"ru": "Прямой диван-кровать Эстер",
+				"be": "Прамы дыван-ложак Эстэр",
+				"en": "Ester Straight Sofa Bed"
+			},
+			"shortDescription": {
+				"ru": "Классический прямой диван с изогнутыми подлокотниками, каретной стяжкой и пружинным блоком.",
+				"be": "Класічны прамы дыван з выгнутымі падлакотнікамі, карэтнай сцяжкай і спружынным блокам.",
+				"en": "Refined straight sofa bed with curved armrests, tufted backrest and spring-block seating."
+			},
+			"description": {
+				"ru": "Диван Эстер сочетает выразительный изогнутый подлокотник и многорядную каретную стяжку спинки. Верхнее и выдвижное сиденье выполнены на базе пружинного блока, спинка — из эластичного ППУ, каркас — из пиломатериалов хвойных пород. Раскладывается в двуспальную кровать механизмом «дельфин». В комплекте две декоративные подушки.",
+				"be": "Дыван Эстэр спалучае выгнуты падлакотнік і шматрадную карэтную сцяжку спінкі. Верхняе і высоўнае сядзенне выкананы на базе спружыннага блока, спінка — з эластычнага ППУ, каркас — з піламатэрыялаў хвойных парод. Раскладваецца ў двухспальны ложак механізмам «дэльфін». У камплекце дзве дэкаратыўныя падушкі.",
+				"en": "Ester pairs sculpted curved armrests with deep multi-row backrest tufting for living rooms and studies. Both main and pull-out seats use spring units over a solid conifer frame, unfolding smoothly via a dolphin mechanism. Supplied with two decorative cushions."
+			},
+			"priceByn": 3513,
+			"availability": "made_to_order",
+			"leadTimeDays": 21,
+			"featured": true,
+			"gridSpan": 1,
+			"images": ["/images/products/ester.webp"],
+			"dimensions": {
+				"widthCm": 230,
+				"depthCm": 102,
+				"heightCm": 95,
+				"sleepingAreaCm": "190 × 135"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Мягкий велюр, пружинный блок, каркас из массива хвои",
+				"be": "Мяккі велюр, спружынны блок, каркас з масіва хвоі",
+				"en": "Soft velour, spring block, conifer timber frame"
+			},
+			"careNote": {
+				"ru": "Чистите мягкой щёткой по направлению ворса; не ставьте диван вплотную к радиаторам отопления.",
+				"be": "Чысціце мяккай шчоткай па кірунку ворсу; не стаўце дыван ушчыльную да радыятараў ацяплення.",
+				"en": "Brush gently along the nap and keep clear of direct radiator heat."
+			},
+			"mechanism": {
+				"ru": "Дельфин (без короба)",
+				"be": "Дэльфін (без скрыні)",
+				"en": "Dolphin mechanism"
+			},
+			"storageBox": false,
+			"swatches": [
+				{
+					"id": "warm-taupe",
+					"hex": "#9E8D78",
+					"name": {"ru": "Тёплый тауп", "be": "Цёплы таўп", "en": "Warm taupe"}
+				},
+				{
+					"id": "cream-linen",
+					"hex": "#E3DDD1",
+					"name": {"ru": "Молочный лён", "be": "Малочны лён", "en": "Cream linen"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-003",
+			"slug": "divan-krovat-uglovoj-ulyana",
+			"sku": "ALF-003",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Угловой диван-кровать Ульяна",
+				"be": "Вуглавы дыван-ложак Ульяна",
+				"en": "Ulyana Corner Sofa Bed"
+			},
+			"shortDescription": {
+				"ru": "Компактный угловой диван с независимым пружинным блоком, бельевым коробом и двумя подушками.",
+				"be": "Кампактны вуглавы дыван з незалежным спружынным блокам, скрыняй для бялізны і дзвюма падушкамі.",
+				"en": "Balanced corner sofa bed with pocket springs, under-chaise storage and dolphin pull-out bed."
+			},
+			"description": {
+				"ru": "Диван-кровать угловой Ульяна создан для повседневного отдыха и сна. Независимый пружинный блок поддерживает комфортную посадку, механизм «дельфин» быстро превращает диван в двуспальную кровать, а встроенный короб вмещает комплект постельного белья. Возможна лево- или правосторонняя конфигурация.",
+				"be": "Дыван-ложак вуглавы Ульяна створаны для штодзённага адпачынку і сну. Незалежны спружынны блок падтрымлівае камфортную пасадку, механізм «дэльфін» хутка ператварае дыван у двухспальны ложак, а ўбудаваная скрыня змяшчае камплект пасцельнай бялізны. Магчымы левы або правы вугал.",
+				"en": "Designed for everyday living and sleeping, Ulyana combines pocket-spring seating with an easy dolphin sleeping deck and spacious bedding storage. Available in left- or right-hand corner layouts and custom showroom upholstery."
+			},
+			"priceByn": 2341,
+			"availability": "in_stock",
+			"leadTimeDays": 5,
+			"featured": true,
+			"gridSpan": 1,
+			"images": ["/images/products/ulyana.webp"],
+			"dimensions": {
+				"widthCm": 245,
+				"depthCm": 165,
+				"heightCm": 90,
+				"sleepingAreaCm": "205 × 140"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Износостойкая ткань, независимый пружинный блок, дерево",
+				"be": "Зносаўстойлівая тканіна, незалежны спружынны блок, дрэва",
+				"en": "Hard-wearing upholstery fabric, pocket-spring core, timber frame"
+			},
+			"careNote": {
+				"ru": "Допускается сухая чистка пылесосом и деликатное удаление загрязнений влажной микрофиброй.",
+				"be": "Дапускаецца сухая чыстка пыласосам і далікатнае выдаленне забруджванняў вільготнай мікрафібрай.",
+				"en": "Vacuum regularly and wipe spots lightly with a damp microfibre cloth."
+			},
+			"mechanism": {
+				"ru": "Дельфин",
+				"be": "Дэльфін",
+				"en": "Dolphin"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "stone-beige",
+					"hex": "#BDB6A7",
+					"name": {"ru": "Каменно-бежевый", "be": "Каменна-бэжавы", "en": "Stone beige"}
+				},
+				{
+					"id": "walnut-brown",
+					"hex": "#6E5847",
+					"name": {"ru": "Ореховый", "be": "Арэхавы", "en": "Walnut brown"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-004",
+			"slug": "divan-krovat-yaroslava",
+			"sku": "ALF-004",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Диван-кровать Ярослава",
+				"be": "Дыван-ложак Яраслава",
+				"en": "Yaroslava Sofa Bed"
+			},
+			"shortDescription": {
+				"ru": "Современный прямой диван со съёмными боковинами, механизмом «тик-так» и широким спальным местом.",
+				"be": "Сучасны прамы дыван са здымнымі бакавінамі, механізмам «цік-так» і шырокім спальным месцам.",
+				"en": "Modern straight sofa bed with removable armrests, floor-safe tik-tak lift and pocket springs in seat and back."
+			},
+			"description": {
+				"ru": "Ярослава — удобная современная модель для гостиной и ежедневного сна. И сиденье, и спинка собраны на независимом пружинном блоке, создавая ровное спальное место. Механизм «тик-так» бережно шагает над полом без царапин на паркете и ковре. Съёмные боковины упрощают занос через узкие дверные проёмы. В комплекте бельевой короб, 3 подушки спинки и 2 декоративные подушки.",
+				"be": "Яраслава — зручная сучасная мадэль для гасцінай і штодзённага сну. І сядзенне, і спінка сабраны на незалежным спружынным блоку, ствараючы роўнае спальнае месца. Механізм «цік-так» беражліва крочыць над падлогай. Здымныя бакавіны спрашчаюць занос. У камплекце скрыня для бялізны, 3 падушкі спінкі і 2 дэкаратыўныя падушкі.",
+				"en": "Yaroslava features pocket springs in both seat and backrest for an even sleeping surface. Its stepping tik-tak mechanism protects parquet and rugs, while removable side panels make doorway delivery effortless. Includes an under-seat storage box, three back cushions and two scatter cushions."
+			},
+			"priceByn": 1941,
+			"oldPriceByn": 2150,
+			"availability": "in_stock",
+			"leadTimeDays": 3,
+			"featured": true,
+			"heroQuickPick": true,
+			"gridSpan": 2,
+			"images": ["/images/products/yaroslava.webp"],
+			"dimensions": {
+				"widthCm": 228,
+				"depthCm": 106,
+				"heightCm": 88,
+				"sleepingAreaCm": "200 × 150"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Рогожка / велюр, двойной независимый пружинный блок, дерево",
+				"be": "Рагожка / велюр, падвойны незалежны спружынны блок, дрэва",
+				"en": "Woven textile or velour, dual pocket-spring unit, timber frame"
+			},
+			"careNote": {
+				"ru": "Чехлы декоративных подушек очищайте бережно при температуре до 30 °C без отжима.",
+				"be": "Чахлы дэкаратыўных падушак ачышчайце беражліва пры тэмпературы да 30 °C без адціску.",
+				"en": "Clean removable cushion covers gently at 30 °C without spin drying."
+			},
+			"mechanism": {
+				"ru": "Тик-так (шагающая еврокнига)",
+				"be": "Цік-так (крокавая еўракніга)",
+				"en": "Tik-tak stepping mechanism"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "oat-linen",
+					"hex": "#D8D1C5",
+					"name": {"ru": "Овсяный лён", "be": "Аўсяны лён", "en": "Oat linen"}
+				},
+				{
+					"id": "moss-grey",
+					"hex": "#6E7068",
+					"name": {"ru": "Серо-оливковый", "be": "Шэра-аліўкавы", "en": "Moss grey"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-005",
+			"slug": "divan-krovat-anastasiya-01",
+			"sku": "ALF-005",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Диван-кровать Анастасия 01/2",
+				"be": "Дыван-ложак Анастасія 01/2",
+				"en": "Anastasiya 01/2 Accordion Sofa"
+			},
+			"shortDescription": {
+				"ru": "Компактный диван с механизмом «аккордеон» и ортопедической пружинной змейкой для ежедневного сна.",
+				"be": "Кампактны дыван з механізмам «акардэон» і артапедычнай спружыннай змейкай для штодзённага сну.",
+				"en": "Space-saving accordion sofa bed with sinuous spring suspension and seamless flat sleeping deck."
+			},
+			"description": {
+				"ru": "Серия Анастасия 01 разработана для небольших комнат и ежедневного использования. Механизм «аккордеон» компактен в сложенном состоянии и раскладывается вперёд в ровное спальное место без ощутимых стыков. Пружинная змейка придаёт сиденью упругость и долговечность. В комплекте две декоративные подушки.",
+				"be": "Серыя Анастасія 01 распрацавана для невялікіх пакояў і штодзённага выкарыстання. Механізм «акардэон» кампактны ў складзеным выглядзе і раскладваецца наперад у роўнае спальнае месца без стыкаў. Спружынная змейка надае сядзенню пругкасць. У камплекце дзве дэкаратыўныя падушкі.",
+				"en": "Built for compact rooms and daily sleeping, the Anastasiya 01 accordion frame keeps a tight daytime footprint and pulls forward into a level bed without felt seams. Sinuous springs prevent sagging over long use."
+			},
+			"priceByn": 1464,
+			"availability": "in_stock",
+			"leadTimeDays": 4,
+			"images": ["/images/products/anastasiya.webp"],
+			"dimensions": {
+				"widthCm": 165,
+				"depthCm": 105,
+				"heightCm": 90,
+				"sleepingAreaCm": "195 × 140"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Тканевая обивка, пружинная змейка, ППУ, дерево",
+				"be": "Тканінавая абіўка, спружынная змейка, ППУ, дрэва",
+				"en": "Woven fabric, sinuous springs, high-density foam, timber"
+			},
+			"careNote": {
+				"ru": "Регулярно проветривайте спальное место и очищайте обивку мягкой щёткой.",
+				"be": "Рэгулярна праветрывайце спальнае месца і ачышчайце абіўку мяккай шчоткай.",
+				"en": "Air the mattress deck periodically and vacuum with a soft upholstery nozzle."
+			},
+			"mechanism": {
+				"ru": "Аккордеон",
+				"be": "Акардэон",
+				"en": "Accordion pull-forward"
+			},
+			"storageBox": false,
+			"swatches": [
+				{
+					"id": "warm-sand",
+					"hex": "#D0C6B4",
+					"name": {"ru": "Тёплый песок", "be": "Цёплы пясок", "en": "Warm sand"}
+				},
+				{
+					"id": "terracotta-clay",
+					"hex": "#9A6751",
+					"name": {"ru": "Терракота", "be": "Тэракота", "en": "Terracotta clay"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-006",
+			"slug": "nabor-mebeli-lyudmila",
+			"sku": "ALF-006",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Набор мягкой мебели Людмила",
+				"be": "Набор мяккай мэблі Людміла",
+				"en": "Lyudmila Living Room Sofa Set"
+			},
+			"shortDescription": {
+				"ru": "Полный ансамбль для гостиной: диван-кровать с механизмом «пума», два кресла и четыре подушки.",
+				"be": "Поўны ансамбль для гасцінай: дыван-ложак з механізмам «пума», два крэслы і чатыры падушкі.",
+				"en": "Complete living-room suite comprising a Puma-mechanism sofa bed, two matching armchairs and four cushions."
+			},
+			"description": {
+				"ru": "Набор Людмила — современная классика для просторной гостиной. В комплект входят раскладной диван, два кресла (возможна комплектация с одним креслом) и 4 декоративные подушки. Верхнее сиденье выполнено на пружинном блоке и пружинной змейке, каркас — из массива хвойных пород. Механизм «пума» трансформируется плавно, не касаясь пола и ковровых покрытий.",
+				"be": "Набор Людміла — сучасная класіка для прасторнай гасцінай. У камплект уваходзяць раскладны дыван, два крэслы (магчымая камплектацыя з адным крэслам) і 4 дэкаратыўныя падушкі. Механізм «пума» раскладваецца плаўна, не дакранаючыся да падлогі і дываноў.",
+				"en": "A complete classic lounge ensemble for generous living rooms. Features a sofa bed with floor-safe Puma lifting mechanism, two coordinating armchairs (or single-armchair option) and four scatter cushions built on spring units and conifer frames."
+			},
+			"priceByn": 3830,
+			"availability": "made_to_order",
+			"leadTimeDays": 24,
+			"images": ["/images/products/lyudmila.webp"],
+			"dimensions": {
+				"widthCm": 225,
+				"depthCm": 100,
+				"heightCm": 96,
+				"sleepingAreaCm": "195 × 140"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Жаккард / велюр, пружинный блок + змейка, хвойный каркас",
+				"be": "Жакард / велюр, спружынны блок + змейка, хвойны каркас",
+				"en": "Jacquard or velour, spring block and sinuous springs, conifer frame"
+			},
+			"careNote": {
+				"ru": "Сухая чистка пылесосом и профессиональная химчистка при сильных загрязнениях.",
+				"be": "Сухая чыстка пыласосам і прафесійная хімчыстка пры моцных забруджваннях.",
+				"en": "Dry vacuuming recommended; use specialist upholstery care for deep cleaning."
+			},
+			"mechanism": {
+				"ru": "Пума (не касается пола)",
+				"be": "Пума (не кранае падлогі)",
+				"en": "Puma no-drag lift"
+			},
+			"storageBox": false,
+			"swatches": [
+				{
+					"id": "linen-ivory",
+					"hex": "#DFD8CA",
+					"name": {"ru": "Слоновая кость", "be": "Слановая косць", "en": "Ivory linen"}
+				},
+				{
+					"id": "cocoa-bronze",
+					"hex": "#856E59",
+					"name": {"ru": "Какао-бронза", "be": "Какава-бронза", "en": "Cocoa bronze"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-007",
+			"slug": "tahta-sofi",
+			"sku": "ALF-007",
+			"category": "sofas",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Тахта Софи",
+				"be": "Тахта Сафі",
+				"en": "Sofi Daybed Couch"
+			},
+			"shortDescription": {
+				"ru": "Уютная тахта для детской или гостевой комнаты с механизмом «еврокнига» и бельевым ящиком.",
+				"be": "Утульная тахта для дзіцячага або гасцявога пакоя з механізмам «еўракніга» і скрыняй для бялізны.",
+				"en": "Compact daybed for a child’s or guest room with reliable Eurobook transformation and bedding storage."
+			},
+			"description": {
+				"ru": "Тахта Софи компактна днём и легко превращается в удобное спальное место благодаря простому и долговечному механизму «еврокнига». Сиденье выполнено на пружинном блоке, внутри есть ящик для постельного белья. Изготавливается в левом и правом исполнении; в комплекте 2 подушки спинки и 1 декоративная подушка.",
+				"be": "Тахта Сафі кампактная ўдзень і лёгка ператвараецца ў зручнае спальнае месца дзякуючы простаму механізму «еўракніга». Сядзенне выканана на спружынным блоку, унутры ёсць скрыня для бялізны. Вырабляецца ў левым і правым варыянце.",
+				"en": "Sofi pairs compact daytime proportions with an effortless Eurobook fold-out, spring-block seating and integrated bedding storage. Configurable left or right with two backrest pillows and one accent pillow."
+			},
+			"priceByn": 796,
+			"availability": "in_stock",
+			"leadTimeDays": 3,
+			"images": ["/images/products/sofi.webp"],
+			"dimensions": {
+				"widthCm": 198,
+				"depthCm": 86,
+				"heightCm": 78,
+				"sleepingAreaCm": "190 × 125"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Мягкая мебельная ткань, пружинный блок, хвойный каркас",
+				"be": "Мяккая мэблевая тканіна, спружынны блок, хвойны каркас",
+				"en": "Soft woven textile, spring core, conifer timber frame"
+			},
+			"careNote": {
+				"ru": "Пятна удаляйте мягкой губкой с мыльной пеной, избегая переувлажнения наполнителя.",
+				"be": "Плямы выдаляйце мяккай губкай з мыльнай пенай, пазбягаючы пераўвільгатнення напаўняльніка.",
+				"en": "Spot-clean with mild soap foam without soaking the padding."
+			},
+			"mechanism": {
+				"ru": "Еврокнига",
+				"be": "Еўракніга",
+				"en": "Eurobook"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "sage-mist",
+					"hex": "#A9B0A2",
+					"name": {"ru": "Шалфейный", "be": "Шалфеевы", "en": "Sage mist"}
+				},
+				{
+					"id": "warm-oat",
+					"hex": "#D8CEBD",
+					"name": {"ru": "Светлый беж", "be": "Светлы бэж", "en": "Light beige"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-008",
+			"slug": "kreslo-krovat-masha",
+			"sku": "ALF-008",
+			"category": "armchairs-chairs",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Кресло-кровать Маша",
+				"be": "Крэсла-ложак Маша",
+				"en": "Masha Sleeper Armchair"
+			},
+			"shortDescription": {
+				"ru": "Универсальное кресло-кровать с выкатным механизмом и бельевым ящиком для гостиной или детской.",
+				"be": "Універсальнае крэсла-ложак з выкатным механізмам і скрыняй для гасцінай або дзіцячай.",
+				"en": "Compact pull-out sleeper armchair with under-seat storage for guest spaces and nurseries."
+			},
+			"description": {
+				"ru": "Кресло-кровать Маша сочетает компактную посадку и полноценное односпальное место на базе износостойкого пенополиуретана. Надёжный выкатной механизм раскладывается одним движением, внутри предусмотрена ёмкость для хранения. Для детских комнат возможно оформление с контрастной декоративной подушкой.",
+				"be": "Крэсла-ложак Маша спалучае кампактную пасадку і паўнавартаснае аднаспальнае месца на базе зносаўстойлівага пенапаліурэтану. Надзейны выкатны механізм раскладваецца адным рухам, унутры ёсць скрыня для захоўвання.",
+				"en": "Masha offers a compact footprint by day and unfolds smoothly into a single guest bed using a sturdy roll-out frame. High-resilience polyurethane foam holds its contour, with a neat storage bay underneath."
+			},
+			"priceByn": 863,
+			"availability": "in_stock",
+			"leadTimeDays": 3,
+			"featured": true,
+			"heroQuickPick": true,
+			"gridSpan": 1,
+			"images": ["/images/products/masha.webp"],
+			"dimensions": {
+				"widthCm": 98,
+				"depthCm": 92,
+				"heightCm": 86,
+				"sleepingAreaCm": "190 × 70"
+			},
+			"materials": ["fabric", "wood"],
+			"materialSummary": {
+				"ru": "Мебельная ткань, ППУ высокой плотности, деревянный каркас",
+				"be": "Мэблевая тканіна, ППУ высокай шчыльнасці, драўляны каркас",
+				"en": "Upholstery textile, high-density foam, wooden frame"
+			},
+			"careNote": {
+				"ru": "Очищайте пылесосом с мягкой насадкой раз в неделю.",
+				"be": "Ачышчайце пыласосам з мяккай насадкай раз на тыдзень.",
+				"en": "Vacuum weekly with a soft brush nozzle."
+			},
+			"mechanism": {
+				"ru": "Выкатной",
+				"be": "Выкатны",
+				"en": "Roll-out"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "sand-boucle",
+					"hex": "#DCD4C6",
+					"name": {"ru": "Кремовый", "be": "Крэмавы", "en": "Cream sand"}
+				},
+				{
+					"id": "olive-velour",
+					"hex": "#626658",
+					"name": {"ru": "Оливковый", "be": "Аліўкавы", "en": "Olive velour"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-009",
+			"slug": "kreslo-grand",
+			"sku": "ALF-009",
+			"category": "armchairs-chairs",
+			"brand": "AKS",
+			"name": {
+				"ru": "Обеденное кресло Grand",
+				"be": "Абедзеннае крэсла Grand",
+				"en": "Grand Dining Armchair"
+			},
+			"shortDescription": {
+				"ru": "Эргономичное мягкое кресло на тонких металлических опорах для столовой, кабинета или гостиной.",
+				"be": "Эрганамічнае мяккае крэсла на тонкіх металічных апорах для сталовай, кабінета або гасцінай.",
+				"en": "Ergonomic upholstered dining and accent armchair on slender dark metal legs."
+			},
+			"description": {
+				"ru": "Кресло Grand из коллекции партнёра AKS выделяется обволакивающей спинкой с деликатной прострочкой и устойчивыми коническими ножками. Подходит для обеденной группы, туалетного столика или зоны чтения.",
+				"be": "Крэсла Grand з калекцыі партнёра AKS вылучаецца абхопліваючай спінкай з далікатнай прастрочкай і ўстойлівымі канічнымі ножкамі. Падыходзіць для абедзеннай зоны або кабінета.",
+				"en": "From partner brand AKS, the Grand armchair pairs a supportive curved backrest with refined vertical stitching and slim powder-coated steel legs — equally at home around a dining table or reading corner."
+			},
+			"priceByn": 395,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 4,
+			"featured": true,
+			"heroQuickPick": true,
+			"gridSpan": 1,
+			"images": ["/images/products/kreslo-grand.webp"],
+			"dimensions": {
+				"widthCm": 58,
+				"depthCm": 60,
+				"heightCm": 82,
+				"weightKg": 8.5
+			},
+			"materials": ["fabric", "metal_glass"],
+			"materialSummary": {
+				"ru": "Бархатистый велюр, металлический каркас с матовым покрытием",
+				"be": "Аксаміцісты велюр, металічны каркас з матавым пакрыццём",
+				"en": "Velvet-touch upholstery, matte powder-coated steel base"
+			},
+			"careNote": {
+				"ru": "Протирайте металлические опоры сухой салфеткой; обивку очищайте пеной для велюра.",
+				"be": "Працірайце металічныя апоры сухой сурвэткай; абіўку ачышчайце пенай для велюру.",
+				"en": "Wipe metal legs dry and refresh upholstery with mild fabric foam."
+			},
+			"swatches": [
+				{
+					"id": "amber-cognac",
+					"hex": "#9B7B5C",
+					"name": {"ru": "Коньячный", "be": "Каньячны", "en": "Cognac"}
+				},
+				{
+					"id": "charcoal-velvet",
+					"hex": "#3B3C39",
+					"name": {"ru": "Антрацит", "be": "Антрацыт", "en": "Anthracite"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-010",
+			"slug": "stul-ameli",
+			"sku": "ALF-010",
+			"category": "armchairs-chairs",
+			"brand": "AKS",
+			"name": {
+				"ru": "Стул Амели",
+				"be": "Крэсла Амелі",
+				"en": "Ameli Dining Chair"
+			},
+			"shortDescription": {
+				"ru": "Лёгкий обеденный стул с мягкой посадкой и лаконичным силуэтом для современной кухни.",
+				"be": "Лёгкае абедзеннае крэсла з мяккай пасадкай і лаканічным сілуэтам для сучаснай кухні.",
+				"en": "Lightweight dining chair with gently contoured backrest and clean architectural lines."
+			},
+			"description": {
+				"ru": "Стул Амели разработан для ежедневных семейных обедов: мягкое сиденье с износостойкой обивкой легко очищается, а устойчивый каркас выдерживает интенсивную нагрузку. В салоне можно подобрать комплект к обеденному столу в тон.",
+				"be": "Крэсла Амелі створана для штодзённых сямейных абедаў: мяккае сядзенне са зносаўстойлівай абіўкай лёгка ачышчаецца, а ўстойлівы каркас вытрымлівае інтэнсіўную нагрузку.",
+				"en": "Ameli balances everyday durability with an airy silhouette. Its cushioned seat cleans easily and pairs naturally with wood or travertine-look dining tables."
+			},
+			"priceByn": 215,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 3,
+			"images": ["/images/products/stul-ameli.webp"],
+			"dimensions": {
+				"widthCm": 49,
+				"depthCm": 56,
+				"heightCm": 84,
+				"weightKg": 5.8
+			},
+			"materials": ["fabric", "metal_glass"],
+			"materialSummary": {
+				"ru": "Износостойкий велюр, стальные опоры",
+				"be": "Зносаўстойлівы велюр, сталёвыя апоры",
+				"en": "Easy-clean velour, steel legs"
+			},
+			"careNote": {
+				"ru": "Удаляйте бытовые пятна сразу мягкой влажной тканью без абразивов.",
+				"be": "Выдаляйце бытавыя плямы адразу мяккай вільготнай тканінай без абразіваў.",
+				"en": "Blot food spills promptly with a damp soft cloth."
+			},
+			"swatches": [
+				{
+					"id": "sand-grey",
+					"hex": "#C2BCB0",
+					"name": {"ru": "Песочно-серый", "be": "Пясочна-шэры", "en": "Sand grey"}
+				},
+				{
+					"id": "deep-olive",
+					"hex": "#4B4F43",
+					"name": {"ru": "Тёмная олива", "be": "Цёмная аліва", "en": "Deep olive"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-011",
+			"slug": "banketka-ronda",
+			"sku": "ALF-011",
+			"category": "armchairs-chairs",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Бескаркасная банкетка Ронда",
+				"be": "Бескаркасная банкетка Ронда",
+				"en": "Ronda Soft Pouf"
+			},
+			"shortDescription": {
+				"ru": "Лёгкий округлый пуф без острых углов со съёмным чехлом на молнии и упругим наполнителем.",
+				"be": "Лёгкі круглявы пуф без вострых вуглоў са здымным чахлом на маланцы і пругкім напаўняльнікам.",
+				"en": "Lightweight round frameless pouf with zipped outer cover and resilient shredded-foam core."
+			},
+			"description": {
+				"ru": "Мягкая бескаркасная банкетка Ронда гармонично впишется в прихожую, гостиную, спальню или детскую. Отсутствие твёрдых углов делает её безопасной для семей с маленькими детьми. Внешний чехол из плотной ткани или экокожи застёгивается на молнию; внутренний чехол заполнен упругой крошкой ППУ, которая не слёживается и не впитывает влагу.",
+				"be": "Мяккая бескаркасная банкетка Ронда гарманічна ўпішацца ў пярэдні пакой, гасціную або дзіцячую. Адсутнасць вострых вуглоў робіць яе бяспечнай для сем’яў з маленькімі дзецьмі. Знешні чахол на маланцы, унутраны напаўняльнік — крошка ППУ.",
+				"en": "With zero hard edges, the Ronda frameless pouf moves easily between hallway, lounge and nursery. Its outer textile or eco-leather cover zips off for cleaning, while shredded polyurethane foam holds plush loft without clumping."
+			},
+			"priceByn": 71,
+			"availability": "in_stock",
+			"leadTimeDays": 2,
+			"images": ["/images/products/ronda.webp"],
+			"dimensions": {
+				"widthCm": 45,
+				"depthCm": 45,
+				"heightCm": 40,
+				"weightKg": 3.2
+			},
+			"materials": ["fabric", "eco_leather"],
+			"materialSummary": {
+				"ru": "Плотная ткань / экокожа на молнии, внутренний чехол, крошка ППУ",
+				"be": "Шчыльная тканіна / экаскура на маланцы, унутраны чахол, крошка ППУ",
+				"en": "Heavyweight fabric or eco-leather zipped cover, shredded foam core"
+			},
+			"careNote": {
+				"ru": "Внешний чехол можно снять и бережно очистить вручную или влажной салфеткой (для экокожи).",
+				"be": "Знешні чахол можна зняць і беражліва ачысціць уручную або вільготнай сурвэткай.",
+				"en": "Unzip outer cover for gentle hand washing, or wipe clean for eco-leather."
+			},
+			"swatches": [
+				{
+					"id": "warm-ochre",
+					"hex": "#B48F64",
+					"name": {"ru": "Охра", "be": "Охра", "en": "Warm ochre"}
+				},
+				{
+					"id": "espresso-eco",
+					"hex": "#4B3F36",
+					"name": {
+						"ru": "Эспрессо экокожа",
+						"be": "Эспрэса экаскура",
+						"en": "Espresso eco-leather"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-012",
+			"slug": "kreslo-meshok-chelsi",
+			"sku": "ALF-012",
+			"category": "armchairs-chairs",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Бескаркасное кресло-мешок Челси",
+				"be": "Бескаркаснае крэсла-мяшок Чэлсі",
+				"en": "Chelsea Lounge Beanbag"
+			},
+			"shortDescription": {
+				"ru": "Удобное бескаркасное кресло со съёмным чехлом на молнии и эластичным наполнителем из крошки ППУ.",
+				"be": "Зручнае бескаркаснае крэсла са здымным чахлом на маланцы і эластычным напаўняльнікам з крошкі ППУ.",
+				"en": "Adaptive frameless lounge chair with removable zipped cover and ergonomic shredded-foam fill."
+			},
+			"description": {
+				"ru": "Кресло-мешок Челси легко переносится из гостиной в детскую или на террасу загородного дома. Наполнитель из крошки пенополиуретана равномерно распределяется под нагрузкой, обеспечивая мягкую поддержку спины и сохраняя пышную форму. Съёмный плотный чехол на молнии упрощает уход.",
+				"be": "Крэсла-мяшок Чэлсі лёгка пераносіцца з гасцінай у дзіцячую або на тэрасу загараднага дома. Напаўняльнік з крошкі ППУ раўнамерна размяркоўваецца пад нагрузкай і добра трымае форму.",
+				"en": "Light enough to move from living room to terrace, Chelsea moulds naturally to your posture. Shredded polyurethane foam offers lasting resilience compared with standard beads, wrapped inside a removable zipped cover."
+			},
+			"priceByn": 311,
+			"availability": "in_stock",
+			"leadTimeDays": 2,
+			"images": ["/images/products/chelsi.webp"],
+			"dimensions": {
+				"widthCm": 85,
+				"depthCm": 85,
+				"heightCm": 105,
+				"weightKg": 5.5
+			},
+			"materials": ["fabric"],
+			"materialSummary": {
+				"ru": "Плотный тканевый чехол на молнии, крошка ППУ",
+				"be": "Шчыльны тканінавы чахол на маланцы, крошка ППУ",
+				"en": "Heavy woven zipped cover, shredded polyurethane foam"
+			},
+			"careNote": {
+				"ru": "Стирайте съёмный внешний чехол на деликатном режиме при 30 °C.",
+				"be": "Сцірайце здымны знешні чахол на далікатным рэжыме пры 30 °C.",
+				"en": "Machine-wash removable outer cover on a gentle 30 °C cycle."
+			},
+			"swatches": [
+				{
+					"id": "stone-linen",
+					"hex": "#BDB9AE",
+					"name": {"ru": "Светлый камень", "be": "Светлы камень", "en": "Light stone"}
+				},
+				{
+					"id": "ink-charcoal",
+					"hex": "#2F312B",
+					"name": {"ru": "Графит", "be": "Графіт", "en": "Charcoal"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-013",
+			"slug": "krovat-zabava",
+			"sku": "ALF-013",
+			"category": "bedrooms",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Кровать Забава с подъёмным механизмом",
+				"be": "Ложак Забава з пад’ёмным механізмам",
+				"en": "Zabava Upholstered Storage Bed"
+			},
+			"shortDescription": {
+				"ru": "Классическая двуспальная кровать из массива хвои со встроенным ортопедическим матрасом и коробом.",
+				"be": "Класічны двухспальны ложак з масіва хвоі з убудаваным артапедычным матрацам і скрыняй.",
+				"en": "Upholstered double bed on a conifer wood frame with pocket-spring orthopaedic mattress and lift-up storage."
+			},
+			"description": {
+				"ru": "Кровать Забава создана для просторных спален и загородных домов. Каркас выполнен из натуральной древесины хвойных пород. Встроенный ортопедический матрас на базе независимого пружинного блока и ППУ бережно поддерживает позвоночник и не проседает со временем. Подъёмный механизм открывает крупный ящик для белья; в комплекте две декоративные подушки.",
+				"be": "Ложак Забава створаны для прасторных спальняў і загарадных дамоў. Каркас выкананы з натуральнай драўніны хвойных парод. Артапедычны матрац на базе незалежнага спружыннага блока і ППУ забяспечвае падтрымку спіны. Пад’ёмны механізм адкрывае вялікую скрыню для бялізны.",
+				"en": "Crafted for generous bedrooms, Zabava combines a solid conifer frame with an integrated pocket-spring and foam orthopaedic mattress. A smooth lift-up base reveals full-footprint linen storage, complemented by two matching pillows."
+			},
+			"priceByn": 2310,
+			"availability": "made_to_order",
+			"leadTimeDays": 21,
+			"featured": true,
+			"gridSpan": 1,
+			"images": ["/images/products/zabava.webp"],
+			"dimensions": {
+				"widthCm": 178,
+				"depthCm": 218,
+				"heightCm": 112,
+				"sleepingAreaCm": "160 × 200"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Каркас из хвои, ортопедический независимый пружинный блок, ППУ, мягкая обивка",
+				"be": "Каркас з хвоі, артапедычны незалежны спружынны блок, ППУ, мяккая абіўка",
+				"en": "Conifer timber frame, pocket-spring orthopaedic mattress, foam, soft upholstery"
+			},
+			"careNote": {
+				"ru": "Используйте защитный наматрасник и проветривайте короб раз в месяц.",
+				"be": "Выкарыстоўвайце ахоўны наматраснік і праветрывайце скрыню раз на месяц.",
+				"en": "Pair with a breathable mattress protector and air the storage base monthly."
+			},
+			"mechanism": {
+				"ru": "Подъёмный механизм на газлифтах",
+				"be": "Пад’ёмны механізм на газліфтах",
+				"en": "Gas-lift storage base"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "ivory-velour",
+					"hex": "#E2DBD0",
+					"name": {"ru": "Кремовый велюр", "be": "Крэмавы велюр", "en": "Cream velour"}
+				},
+				{
+					"id": "warm-bronze",
+					"hex": "#927E67",
+					"name": {"ru": "Бронзовый тауп", "be": "Бронзавы таўп", "en": "Bronze taupe"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-014",
+			"slug": "krovat-afrodita-1",
+			"sku": "ALF-014",
+			"category": "bedrooms",
+			"brand": "Sav-Line",
+			"name": {
+				"ru": "Кровать Афродита-1",
+				"be": "Ложак Афрадыта-1",
+				"en": "Afrodita-1 Classic Bed"
+			},
+			"shortDescription": {
+				"ru": "Элегантная кровать с фигурным изголовьем, ортопедическим матрасом и вместительным коробом.",
+				"be": "Элегантны ложак з фігурным узгалоўем, артапедычным матрацам і ёмістай скрыняй.",
+				"en": "Classic upholstered double bed featuring a sculpted headboard, pocket-spring mattress and lift-up box."
+			},
+			"description": {
+				"ru": "Кровать Афродита-1 выделяется выразительным мягким изголовьем и прочным каркасом из дерева хвойных пород. Ортопедический матрас с независимым пружинным блоком и ППУ держит форму годами. Подъёмный механизм обеспечивает удобный доступ к просторному ящику для белья; в комплекте 2 подушки.",
+				"be": "Ложак Афрадыта-1 вылучаецца мяккім фігурным узгалоўем і трывалым каркасам з дрэва хвойных парод. Артапедычны матрац з незалежным спружынным блокам і ППУ добра трымае форму. Прадугледжаны пад’ёмны механізм і скрыня для бялізны.",
+				"en": "Afrodita-1 pairs a softly arched classic headboard with a timber frame, pocket-spring orthopaedic mattress and full under-bed storage box lifted via gas struts."
+			},
+			"priceByn": 2173,
+			"availability": "made_to_order",
+			"leadTimeDays": 21,
+			"images": ["/images/products/afrodita-1.webp"],
+			"dimensions": {
+				"widthCm": 176,
+				"depthCm": 216,
+				"heightCm": 115,
+				"sleepingAreaCm": "160 × 200"
+			},
+			"materials": ["fabric", "spring_block", "wood"],
+			"materialSummary": {
+				"ru": "Хвойный каркас, независимый пружинный блок + ППУ, велюровая обивка",
+				"be": "Хвойны каркас, незалежны спружынны блок + ППУ, велюравая абіўка",
+				"en": "Conifer frame, pocket springs and foam, velour upholstery"
+			},
+			"careNote": {
+				"ru": "Чистите изголовье мягкой сухой щёткой без применения растворителей.",
+				"be": "Чысціце ўзгалоўе мяккай сухой шчоткай без выкарыстання растваральнікаў.",
+				"en": "Brush the headboard gently with a dry upholstery brush; avoid solvents."
+			},
+			"mechanism": {
+				"ru": "Подъёмный механизм",
+				"be": "Пад’ёмны механізм",
+				"en": "Lift-up storage mechanism"
+			},
+			"storageBox": true,
+			"swatches": [
+				{
+					"id": "linen-sand",
+					"hex": "#D7CEC0",
+					"name": {"ru": "Песочный", "be": "Пясочны", "en": "Sand"}
+				},
+				{
+					"id": "muted-slate",
+					"hex": "#6C6E69",
+					"name": {
+						"ru": "Приглушённый серый",
+						"be": "Прыглушаны шэры",
+						"en": "Muted slate"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-015",
+			"slug": "matras-eos-aspekt",
+			"sku": "ALF-015",
+			"category": "bedrooms",
+			"brand": "ЭОС / EOS",
+			"name": {
+				"ru": "Ортопедический матрас ЭОС Аспект",
+				"be": "Артапедычны матрац ЭОС Аспект",
+				"en": "EOS Aspekt Orthopaedic Mattress"
+			},
+			"shortDescription": {
+				"ru": "Белорусский ортопедический матрас фабрики ЭОС с анатомической поддержкой позвоночника.",
+				"be": "Беларускі артапедычны матрац фабрыкі ЭОС з анатамічнай падтрымкай пазваночніка.",
+				"en": "Belarusian-made EOS orthopaedic mattress engineered for balanced spinal support."
+			},
+			"description": {
+				"ru": "Матрас серии «Аспект» от белорусского производителя ЭОС обеспечивает точечное распределение нагрузки и спокойный сон. Доступны стандартные и индивидуальные размеры спального места — консультанты салона помогут подобрать жёсткость под вес и основание кровати.",
+				"be": "Матрац серыі «Аспект» ад беларускага вытворцы ЭОС забяспечвае кропкавае размеркаванне нагрузкі і спакойны сон. Даступны стандартныя і індывідуальныя памеры спальнага месца.",
+				"en": "Crafted by Belarusian sleep specialist EOS, the Aspekt mattress distributes body weight evenly for restful sleep. Available in standard and bespoke dimensions at the Alfa showroom."
+			},
+			"priceByn": 640,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 5,
+			"images": ["/images/products/matras-aspekt.webp"],
+			"dimensions": {
+				"widthCm": 160,
+				"depthCm": 200,
+				"heightCm": 21
+			},
+			"materials": ["spring_block", "fabric"],
+			"materialSummary": {
+				"ru": "Независимый пружинный блок, кокосовая койра / латексный слой, трикотажный чехол",
+				"be": "Незалежны спружынны блок, какосавая койра / латэксны слой, трыкатажны чахол",
+				"en": "Pocket-spring core, coir and comfort layers, breathable knit cover"
+			},
+			"careNote": {
+				"ru": "Переворачивайте матрас каждые 3–6 месяцев по схеме «голова–ноги» и «зима–лето».",
+				"be": "Пераварочвайце матрац кожныя 3–6 месяцаў для раўнамернага зносу.",
+				"en": "Rotate head-to-toe every 3–6 months to ensure even wear."
+			},
+			"swatches": [
+				{
+					"id": "natural-knit",
+					"hex": "#F1ECE3",
+					"name": {
+						"ru": "Светлый трикотаж",
+						"be": "Светлы трыкатаж",
+						"en": "Natural knit"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-016",
+			"slug": "shkaf-innova-h07",
+			"sku": "ALF-016",
+			"category": "bedrooms",
+			"brand": "Kompas",
+			"collection": "Innova",
+			"name": {
+				"ru": "Навесной шкаф-антресоль Innova-H07",
+				"be": "Навясная шафа-антрэсоль Innova-H07",
+				"en": "Innova-H07 Wall Storage Cabinet"
+			},
+			"shortDescription": {
+				"ru": "Модульный навесной шкаф коллекции Innova (шкаф-кровать) в отделке Вудлайн кремовый, ширина 216 см.",
+				"be": "Модульная навясная шафа калекцыі Innova (шафа-ложак) у аздабленні Вудлайн крэмавы, шырыня 216 см.",
+				"en": "Modular wall-mounted cabinet from the Innova Murphy-bed collection in Woodline Cream finish."
+			},
+			"description": {
+				"ru": "Навесной шкаф-полка Innova-H07 дополняет трансформируемую коллекцию Innova для компактных спален, гостиных и детских. Корпус выполнен из белого матового ЛДСП, фасады доступны в оттенках Вудлайн кремовый, Дуб Сонома и Бетон. Шариковые направляющие и металлические ручки-рейлинги.",
+				"be": "Навясная шафа-паліца Innova-H07 дапаўняе модульную калекцыю Innova для кампактных спальняў, гасціных і дзіцячых. Корпус — белы матавы ЛДСП, фасады — Вудлайн крэмавы, Дуб Санома або Бетон.",
+				"en": "Part of the space-saving Innova modular Murphy-bed range, the H07 overhead unit pairs a matte white carcass with Woodline Cream, Sonoma Oak or Concrete facades and sleek chrome rail handles."
+			},
+			"priceByn": 289,
+			"availability": "made_to_order",
+			"leadTimeDays": 30,
+			"images": ["/images/products/innova-h07.webp", "/images/products/innova-h07-alt.webp"],
+			"dimensions": {
+				"widthCm": 216,
+				"depthCm": 47,
+				"heightCm": 60
+			},
+			"materials": ["ldsp_mdf"],
+			"materialSummary": {
+				"ru": "ЛДСП (Вудлайн кремовый / белый матовый), хромированные ручки-рейлинги",
+				"be": "ЛДСП (Вудлайн крэмавы / белы матавы), храмаваныя ручкі-рэйлінгі",
+				"en": "Laminated chipboard (Woodline Cream & matte white), chrome rail handles"
+			},
+			"careNote": {
+				"ru": "Протирайте мягкой слегка влажной салфеткой из микрофибры, затем насухо.",
+				"be": "Працірайце мяккай злёгку вільготнай сурвэткай з мікрафібры, затым насуха.",
+				"en": "Wipe with a lightly damp microfibre cloth and dry immediately."
+			},
+			"swatches": [
+				{
+					"id": "woodline-cream",
+					"hex": "#EAE3D5",
+					"name": {
+						"ru": "Вудлайн кремовый",
+						"be": "Вудлайн крэмавы",
+						"en": "Woodline Cream"
+					}
+				},
+				{
+					"id": "sonoma-oak",
+					"hex": "#C7AE8D",
+					"name": {"ru": "Дуб Сонома", "be": "Дуб Санома", "en": "Sonoma Oak"}
+				},
+				{
+					"id": "concrete-grey",
+					"hex": "#9B9C98",
+					"name": {"ru": "Бетон", "be": "Бетон", "en": "Concrete"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-017",
+			"slug": "komplekt-gostinaya-tess",
+			"sku": "ALF-017",
+			"category": "living-rooms",
+			"brand": "BRW / Black Red White",
+			"collection": "TESS",
+			"name": {
+				"ru": "Комплект для гостиной TESS",
+				"be": "Камплект для гасцінай TESS",
+				"en": "TESS Living Room Wall Suite"
+			},
+			"shortDescription": {
+				"ru": "Лаконичная модульная стенка в контрасте оникса и белого глянца со светодиодной подсветкой.",
+				"be": "Лаканічная модульная сценка ў кантрасце оніксу і белага глянцу са святлодыёднай падсветкай.",
+				"en": "Crisp modular living-room suite in onyx and white finishes with subtle integrated LED lighting."
+			},
+			"description": {
+				"ru": "Набор корпусной мебели TESS объединяет прямые архитектурные линии, вместительное хранение и контраст корпуса «оникс» с белыми фасадами. Встроенная светодиодная подсветка витрин добавляет гостиной вечернюю глубину и лёгкость.",
+				"be": "Набор корпуснай мэблі TESS аб’ядноўвае прамыя лініі, ёмістае захоўванне і кантраст корпуса «онікс» з белымі фасадамі. Святлодыёдная падсветка вітрын дадае інтэр’еру лёгкасць.",
+				"en": "TESS pairs crisp geometric storage modules with an onyx carcass and bright white fronts. Built-in glass-cabinet LED lighting creates warm ambient depth in the evening."
+			},
+			"priceByn": 1340,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 7,
+			"featured": true,
+			"gridSpan": 1,
+			"images": ["/images/products/tess.webp"],
+			"dimensions": {
+				"widthCm": 275,
+				"depthCm": 40,
+				"heightCm": 190
+			},
+			"materials": ["ldsp_mdf", "metal_glass"],
+			"materialSummary": {
+				"ru": "ЛДСП «Оникс», белые фасады, закалённое стекло, LED-подсветка",
+				"be": "ЛДСП «Онікс», белыя фасады, загартаванае шкло, LED-падсветка",
+				"en": "Onyx laminate carcass, white fronts, tempered glass, LED lighting"
+			},
+			"careNote": {
+				"ru": "Используйте салфетки из микрофибры и средства без абразивов.",
+				"be": "Выкарыстоўвайце сурвэткі з мікрафібры і сродкі без абразіваў.",
+				"en": "Clean with microfibre cloths and non-abrasive furniture spray."
+			},
+			"swatches": [
+				{
+					"id": "onyx-white",
+					"hex": "#343635",
+					"name": {"ru": "Оникс / Белый", "be": "Онікс / Белы", "en": "Onyx / White"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-018",
+			"slug": "nabor-loft-gostinaya-2",
+			"sku": "ALF-018",
+			"category": "living-rooms",
+			"brand": "M-Style",
+			"collection": "Лофт-2",
+			"name": {
+				"ru": "Модульная гостиная Лофт-2",
+				"be": "Модульная гасціная Лофт-2",
+				"en": "Loft-2 Living Room Composition"
+			},
+			"shortDescription": {
+				"ru": "Выразительная гостиная длиной 290 см в тёплой древесной текстуре с тёмными графитовыми акцентами.",
+				"be": "Выразная гасціная даўжынёй 290 см у цёплай драўнянай тэкстуры з цёмнымі графітавымі акцэнтамі.",
+				"en": "Architectural 290 cm living-room wall blending warm oak grain with dark graphite framing."
+			},
+			"description": {
+				"ru": "Набор Лофт Гостиная-2 объединяет ТВ-тумбу, шкаф-витрину, пенал и открытые полки в единую композицию шириной 290 см. Надёжная фурнитура и выразительная древесная фактура делают модель центром современной гостиной.",
+				"be": "Набор Лофт Гасціная-2 аб’ядноўвае ТБ-тумбу, шафу-вітрыну, пенал і адкрытыя паліцы ў адзіную кампазіцыю шырынёй 290 см.",
+				"en": "Loft-2 brings together a wide media console, display cabinet, tall storage tower and open shelving across a balanced 290 cm span."
+			},
+			"priceByn": 1390,
+			"priceFrom": true,
+			"availability": "made_to_order",
+			"leadTimeDays": 14,
+			"images": [
+				"/images/products/loft-gostinaya-2.webp",
+				"/images/products/loft-gostinaya-2-alt.webp"
+			],
+			"dimensions": {
+				"widthCm": 290,
+				"depthCm": 40,
+				"heightCm": 195,
+				"weightKg": 160.5
+			},
+			"materials": ["ldsp_mdf", "metal_glass"],
+			"materialSummary": {
+				"ru": "ЛДСП с древесной текстурой, металлические акценты, закалённое стекло",
+				"be": "ЛДСП з драўнянай тэкстурай, металічныя акцэнты, загартаванае шкло",
+				"en": "Wood-grain laminated board, dark metal accents, tempered glass"
+			},
+			"careNote": {
+				"ru": "Протирайте вдоль рисунка волокон сухой или чуть влажной салфеткой.",
+				"be": "Працірайце ўздоўж малюнка валокнаў сухой або злёгку вільготнай сурвэткай.",
+				"en": "Wipe along the wood grain using a dry or slightly damp cloth."
+			},
+			"swatches": [
+				{
+					"id": "loft-oak-graphite",
+					"hex": "#8D6D4D",
+					"name": {
+						"ru": "Дуб крафт / Графит",
+						"be": "Дуб крафт / Графіт",
+						"en": "Craft Oak / Graphite"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-019",
+			"slug": "kollekciya-brw-koen",
+			"sku": "ALF-019",
+			"category": "living-rooms",
+			"brand": "BRW / Black Red White",
+			"collection": "KOEN",
+			"name": {
+				"ru": "Модульная коллекция BRW Коен",
+				"be": "Модульная калекцыя BRW Коэн",
+				"en": "BRW Koen Modular Collection"
+			},
+			"shortDescription": {
+				"ru": "Фирменная модульная система Black Red White в оттенке «Венге Магия» с геометрическими ручками.",
+				"be": "Фірмовая модульная сістэма Black Red White у адценні «Венге Магія» з геаметрычнымі ручкамі.",
+				"en": "Signature Black Red White modular system in rich Wenge Magic finish with architectural square pulls."
+			},
+			"description": {
+				"ru": "Коллекция КОЕН из фирменной секции BRW в салоне «Альфа» позволяет собрать гостиную, спальню, кабинет или столовую из десятков совместимых модулей — комодов, витрин, шкафов и обеденных столов в глубоком древесном тоне Венге Магия.",
+				"be": "Калекцыя КОЭН з фірмовай секцыі BRW у салоне «Альфа» дазваляе сабраць гасціную, спальню, кабінет або сталовую з дзясяткаў сумяшчальных модуляў у глыбокім адценні Венге Магія.",
+				"en": "Displayed in Alfa’s official Black Red White brand section, the Koen range lets you compose living rooms, bedrooms, offices and dining areas from modular sideboards, vitrines and wardrobes in deep Wenge Magic."
+			},
+			"priceByn": 1180,
+			"oldPriceByn": 1320,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 5,
+			"featured": true,
+			"gridSpan": 1,
+			"images": ["/images/products/koen.webp"],
+			"dimensions": {
+				"widthCm": 280,
+				"depthCm": 45,
+				"heightCm": 200
+			},
+			"materials": ["ldsp_mdf", "metal_glass"],
+			"materialSummary": {
+				"ru": "ЛДСП и рамочный МДФ «Венге Магия», металлическая фурнитура BRW",
+				"be": "ЛДСП і рамачны МДФ «Венге Магія», металічная фурнітура BRW",
+				"en": "Wenge Magic laminated board and framed MDF, signature BRW metal hardware"
+			},
+			"careNote": {
+				"ru": "Очищайте антистатическим полиролем для тёмной корпусной мебели.",
+				"be": "Ачышчайце антыстатычным паліролем для цёмнай корпуснай мэблі.",
+				"en": "Dust with an anti-static wood-safe furniture cloth."
+			},
+			"swatches": [
+				{
+					"id": "wenge-magic",
+					"hex": "#3B2D24",
+					"name": {"ru": "Венге Магия", "be": "Венге Магія", "en": "Wenge Magic"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-020",
+			"slug": "kollekciya-brw-stilius",
+			"sku": "ALF-020",
+			"category": "living-rooms",
+			"brand": "BRW / Black Red White",
+			"collection": "STYLIUS",
+			"name": {
+				"ru": "Модульная коллекция BRW Стилиус",
+				"be": "Модульная калекцыя BRW Стыліус",
+				"en": "BRW Stylius Classic Collection"
+			},
+			"shortDescription": {
+				"ru": "Классическая модульная мебель BRW с патинированными фасадами, резными карнизами и латунной фурнитурой.",
+				"be": "Класічная модульная мэбля BRW з пацінаванымі фасадамі, разьбянымі карнізамі і латуннай фурнітурай.",
+				"en": "Timeless BRW classical suite with patinated mouldings, carved cornices and warm antiqued brass pulls."
+			},
+			"description": {
+				"ru": "Стилиус — одна из самых узнаваемых классических серий Black Red White в оттенке «Черешня Античная». Рельефные рамочные фасады, патина и утончённые металлические ручки формируют тёплый, статусный интерьер гостиной или кабинета.",
+				"be": "Стыліус — адна з самых пазнавальных класічных серый Black Red White у адценні «Чарэшня Антычная». Рэльефныя рамачныя фасады і паціна ствараюць цёплы інтэр’ер гасцінай або кабінета.",
+				"en": "One of Black Red White’s hallmark classic collections in Antique Cherry. Profiled MDF frames, subtle patina and brass hardware bring enduring warmth to living rooms and home libraries."
+			},
+			"priceByn": 1290,
+			"oldPriceByn": 1440,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 7,
+			"images": ["/images/products/stilius.webp"],
+			"dimensions": {
+				"widthCm": 290,
+				"depthCm": 44,
+				"heightCm": 201
+			},
+			"materials": ["ldsp_mdf"],
+			"materialSummary": {
+				"ru": "МДФ с патиной «Черешня Античная», ЛДСП, латунная фурнитура",
+				"be": "МДФ з пацінай «Чарэшня Антычная», ЛДСП, латунная фурнітура",
+				"en": "Patinated Antique Cherry MDF fronts, laminated board, brass handles"
+			},
+			"careNote": {
+				"ru": "Протирайте мягкой фланелью без спиртосодержащих жидкостей.",
+				"be": "Працірайце мяккай фланеллю без спіртазмяшчальных вадкасцей.",
+				"en": "Wipe with soft flannel; avoid alcohol-based cleaners."
+			},
+			"swatches": [
+				{
+					"id": "antique-cherry",
+					"hex": "#7D4C34",
+					"name": {
+						"ru": "Черешня античная",
+						"be": "Чарэшня антычная",
+						"en": "Antique cherry"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-021",
+			"slug": "kollekciya-virdzhiniya-dub-bonifacij",
+			"sku": "ALF-021",
+			"category": "living-rooms",
+			"brand": "BRW / Black Red White",
+			"collection": "Вирджиния",
+			"name": {
+				"ru": "Коллекция Вирджиния — Дуб Бонифаций",
+				"be": "Калекцыя Вірджынія — Дуб Баніфацый",
+				"en": "Virginia Collection — Bonifacy Oak"
+			},
+			"shortDescription": {
+				"ru": "Светлая текстурная коллекция для гостиной в оттенках Дуб Бонифаций, Таксус и Сосна Каньон.",
+				"be": "Светлая тэкстурная калекцыя для гасцінай у адценнях Дуб Баніфацый, Таксус і Сасна Каньён.",
+				"en": "Light tactile living-room collection available in Bonifacy Oak, Taxus and Canyon Pine finishes."
+			},
+			"description": {
+				"ru": "Коллекция Вирджиния наполнена естественным рисунком светлого дерева и мягкой геометрией фасадов. Доступны модули в трёх природных палитрах: Дуб Бонифаций, Таксус и Сосна Каньон.",
+				"be": "Калекцыя Вірджынія напоўнена натуральным малюнкам светлага дрэва і мяккай геаметрыяй фасадаў. Даступны модулі ў трох прыродных палітрах: Дуб Баніфацый, Таксус і Сасна Каньён.",
+				"en": "Virginia brings calm natural timber tones to bright living rooms. Mix and match sideboards, display units and media consoles across Bonifacy Oak, Taxus and Canyon Pine."
+			},
+			"priceByn": 750,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 7,
+			"images": ["/images/products/virdzhiniya.webp"],
+			"dimensions": {
+				"widthCm": 240,
+				"depthCm": 42,
+				"heightCm": 192
+			},
+			"materials": ["ldsp_mdf"],
+			"materialSummary": {
+				"ru": "Текстурный ЛДСП и МДФ, шариковые направляющие",
+				"be": "Тэкстурны ЛДСП і МДФ, шарыкавыя накіроўвалыя",
+				"en": "Textured wood-grain laminate and MDF, smooth ball-bearing runners"
+			},
+			"careNote": {
+				"ru": "Сухая уборка или мягкая влажная микрофибра.",
+				"be": "Сухая прыборка або мяккая вільготная мікрафібра.",
+				"en": "Dust dry or wipe with lightly damp microfibre."
+			},
+			"swatches": [
+				{
+					"id": "bonifacy-oak",
+					"hex": "#C2A88B",
+					"name": {"ru": "Дуб Бонифаций", "be": "Дуб Баніфацый", "en": "Bonifacy Oak"}
+				},
+				{
+					"id": "canyon-pine",
+					"hex": "#DDD6C9",
+					"name": {"ru": "Сосна Каньон", "be": "Сасна Каньён", "en": "Canyon Pine"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-022",
+			"slug": "kuhnya-mila-kompo",
+			"sku": "ALF-022",
+			"category": "kitchens",
+			"brand": "Interline",
+			"collection": "Мила",
+			"name": {
+				"ru": "Кухня Мила Компо (под заказ)",
+				"be": "Кухня Міла Компа (пад замову)",
+				"en": "Mila Kompo Bespoke Kitchen"
+			},
+			"shortDescription": {
+				"ru": "Современная модульная кухня с проектированием под ваши размеры прямо в салоне «Альфа».",
+				"be": "Сучасная модульная кухня з праектаваннем пад вашы памеры непасрэдна ў салоне «Альфа».",
+				"en": "Contemporary modular kitchen individually planned to your room measurements at our showroom."
+			},
+			"description": {
+				"ru": "Кухня Мила Компо создаётся по индивидуальному проекту: дизайнеры салона-магазина «Альфа» подберут компоновку шкафов, столешницу, скинали и фасады из плёночного МДФ, HPL-пластика или панелей AlbiCo. Указана ориентировочная стоимость базового погонного модуля.",
+				"be": "Кухня Міла Компа ствараецца па індывідуальным праекце: дызайнеры салона-крамы «Альфа» падбяруць кампаноўку шаф, стальніцу, скіналі і фасады з плёнкавага МДФ, пластыку або панэляў AlbiCo.",
+				"en": "Mila Kompo is tailored to your kitchen layout. Our showroom designers configure cabinetry, worktops, splashbacks and your choice of PVC-wrapped MDF, HPL plastic or AlbiCo gloss panels. Starting price shown per base linear metre."
+			},
+			"priceByn": 980,
+			"oldPriceByn": 1120,
+			"priceFrom": true,
+			"availability": "made_to_order",
+			"leadTimeDays": 30,
+			"featured": true,
+			"gridSpan": 1,
+			"images": ["/images/products/mila-kompo.webp", "/images/products/mila-gloss.webp"],
+			"dimensions": {
+				"widthCm": 260,
+				"depthCm": 60,
+				"heightCm": 214
+			},
+			"materials": ["ldsp_mdf"],
+			"materialSummary": {
+				"ru": "Фасады МДФ / HPL-пластик / AlbiCo, влагостойкая столешница, доводчики",
+				"be": "Фасады МДФ / HPL-пластык / AlbiCo, вільгацеўстойлівая стальніца, даводчыкі",
+				"en": "MDF, HPL or AlbiCo facades, moisture-resistant worktop, soft-close hardware"
+			},
+			"careNote": {
+				"ru": "Не подвергайте плёночные фасады нагреву выше +70 °C; очищайте мягким мыльным раствором без абразивов.",
+				"be": "Не падвяргайце плёнкавыя фасады нагрэву вышэй за +70 °C; ачышчайце мяккім мыльным растворам без абразіваў.",
+				"en": "Keep wrapped fronts away from +70 °C oven blasts; clean with mild non-abrasive soap."
+			},
+			"swatches": [
+				{
+					"id": "cashmere-matte",
+					"hex": "#D7CFC2",
+					"name": {"ru": "Кашемир матовый", "be": "Кашмір матавы", "en": "Matte cashmere"}
+				},
+				{
+					"id": "warm-oak-decor",
+					"hex": "#A88965",
+					"name": {"ru": "Тёплый дуб", "be": "Цёплы дуб", "en": "Warm oak"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-023",
+			"slug": "stol-obedennyj-koen",
+			"sku": "ALF-023",
+			"category": "kitchens",
+			"brand": "BRW / Black Red White",
+			"collection": "KOEN",
+			"name": {
+				"ru": "Обеденный стол BRW Коен",
+				"be": "Абедзенны стол BRW Коэн",
+				"en": "BRW Koen Dining Table"
+			},
+			"shortDescription": {
+				"ru": "Раздвижной обеденный стол с массивными опорами в глубоком оттенке Венге Магия.",
+				"be": "Рассоўны абедзенны стол з масіўнымі апорамі ў глыбокім адценні Венге Магія.",
+				"en": "Extendable dining table with grounded square legs in Wenge Magic finish."
+			},
+			"description": {
+				"ru": "Обеденный стол из коллекции BRW Коен легко собирает всю семью за ужином. Ламинированная столешница устойчива к повседневным нагрузкам, а синхронная вставка увеличивает длину стола для приёма гостей.",
+				"be": "Абедзенны стол з калекцыі BRW Коэн лёгка збірае ўсю сям’ю за вячэрай. Ламінаваная стальніца ўстойлівая да штодзённых нагрузак, а ўстаўка павялічвае даўжыню стала для гасцей.",
+				"en": "Anchored by solid architectural legs, the BRW Koen dining table extends smoothly for family gatherings while keeping a crisp, durable tabletop surface."
+			},
+			"priceByn": 620,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 5,
+			"images": ["/images/products/koen-table.webp", "/images/products/heda-table.webp"],
+			"dimensions": {
+				"widthCm": 160,
+				"depthCm": 90,
+				"heightCm": 76
+			},
+			"materials": ["ldsp_mdf", "wood"],
+			"materialSummary": {
+				"ru": "Ламинированная столешница, массивные опоры МДФ, отделка Венге Магия",
+				"be": "Ламінаваная стальніца, масіўныя апоры МДФ, аздабленне Венге Магія",
+				"en": "Durable laminated top, solid MDF legs, Wenge Magic finish"
+			},
+			"careNote": {
+				"ru": "Используйте подставки под горячую посуду и вытирайте пролитую воду насухо.",
+				"be": "Выкарыстоўвайце падстаўкі пад гарачы посуд і выцірайце пралітую ваду насуха.",
+				"en": "Use trivets under hot cookware and wipe liquid spills dry."
+			},
+			"swatches": [
+				{
+					"id": "wenge-dark",
+					"hex": "#3B2D24",
+					"name": {"ru": "Венге Магия", "be": "Венге Магія", "en": "Wenge Magic"}
+				},
+				{
+					"id": "heda-white-oak",
+					"hex": "#DDD7CB",
+					"name": {
+						"ru": "Белый / Дуб (Хеда)",
+						"be": "Белы / Дуб (Хеда)",
+						"en": "White / Oak (Heda)"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-024",
+			"slug": "shkaf-kupe-maestro",
+			"sku": "ALF-024",
+			"category": "wardrobes-hallways",
+			"brand": "M-Style",
+			"name": {
+				"ru": "Шкаф-купе Маэстро",
+				"be": "Шафа-купэ Маэстра",
+				"en": "Maestro Sliding-Door Wardrobe"
+			},
+			"shortDescription": {
+				"ru": "Вместительный шкаф-купе с зеркальными вставками и тихой раздвижной системой для спальни или прихожей.",
+				"be": "Ёмістая шафа-купэ з люстранымі ўстаўкамі і ціхай рассоўнай сістэмай для спальні або пярэдняга пакоя.",
+				"en": "Generous sliding-door wardrobe with mirror panels and smooth-glide tracks for bedrooms and hallways."
+			},
+			"description": {
+				"ru": "Шкаф-купе Маэстро рационально организует хранение одежды и сезонных вещей благодаря штанге, глубоким полкам и выдвижным ящикам. Зеркальный фасад визуально расширяет комнату и добавляет естественного света.",
+				"be": "Шафа-купэ Маэстра рацыянальна арганізуе захоўванне адзення дзякуючы штанзе, глыбокім паліцам і высоўным скрыням. Люстраны фасад візуальна пашырае прастору.",
+				"en": "Maestro organises seasonal wardrobes with hanging rails, deep shelving and smooth drawers behind quiet mirror-accented sliding doors that brighten the room."
+			},
+			"priceByn": 1420,
+			"priceFrom": true,
+			"availability": "made_to_order",
+			"leadTimeDays": 14,
+			"images": ["/images/products/maestro.webp", "/images/products/boston.webp"],
+			"dimensions": {
+				"widthCm": 220,
+				"depthCm": 60,
+				"heightCm": 220
+			},
+			"materials": ["ldsp_mdf", "metal_glass"],
+			"materialSummary": {
+				"ru": "ЛДСП 18 мм, алюминиевый профиль, зеркало с защитной плёнкой",
+				"be": "ЛДСП 18 мм, алюмініевы профіль, люстэрка з ахоўнай плёнкай",
+				"en": "18 mm laminated board, aluminium track system, safety-backed mirror"
+			},
+			"careNote": {
+				"ru": "Периодически очищайте нижнюю направляющую от пыли пылесосом.",
+				"be": "Перыядычна ачышчайце ніжнюю накіроўвалую ад пылу пыласосам.",
+				"en": "Vacuum the bottom sliding track occasionally to maintain effortless glide."
+			},
+			"swatches": [
+				{
+					"id": "warm-oak-mirror",
+					"hex": "#B79B78",
+					"name": {"ru": "Дуб / Зеркало", "be": "Дуб / Люстэрка", "en": "Oak / Mirror"}
+				},
+				{
+					"id": "white-oak-boston",
+					"hex": "#E7E2D8",
+					"name": {"ru": "Светлый дуб", "be": "Светлы дуб", "en": "Light oak"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-025",
+			"slug": "veshalka-brownie",
+			"sku": "ALF-025",
+			"category": "wardrobes-hallways",
+			"brand": "BRW / Black Red White",
+			"collection": "BROWNIE",
+			"name": {
+				"ru": "Вешалка для прихожей Brownie",
+				"be": "Вешалка для пярэдняга пакоя Brownie",
+				"en": "Brownie Hallway Wall Rack"
+			},
+			"shortDescription": {
+				"ru": "Компактная настенная вешалка с верхней полкой для головных уборов из коллекции Brownie.",
+				"be": "Кампактная насценная вешалка з верхняй паліцай для галаўных убораў з калекцыі Brownie.",
+				"en": "Compact wall-mounted coat panel with upper hat shelf from the Brownie hallway collection."
+			},
+			"description": {
+				"ru": "Настенная вешалка Brownie экономит место в компактной прихожей: вместительная верхняя полка для аксессуаров и надёжные крючки для повседневной верхней одежды. Сочетается со скамьёй и обувницей серии Brownie.",
+				"be": "Насценная вешалка Brownie эканоміць месца ў кампактным пярэднім пакоі: ёмістая верхняя паліца для аксесуараў і надзейныя кручкі для верхняга адзення.",
+				"en": "Brownie keeps compact entryways neat with a sturdy hat shelf and coat hooks that coordinate seamlessly with the Brownie bench and shoe cabinet."
+			},
+			"priceByn": 305,
+			"availability": "in_stock",
+			"leadTimeDays": 3,
+			"images": ["/images/products/veshalka-brownie.webp"],
+			"dimensions": {
+				"widthCm": 80,
+				"depthCm": 26,
+				"heightCm": 107
+			},
+			"materials": ["ldsp_mdf", "metal_glass"],
+			"materialSummary": {
+				"ru": "ЛДСП тёплого древесного тона, металлические крючки",
+				"be": "ЛДСП цёплага драўнянага тону, металічныя кручкі",
+				"en": "Warm wood-tone laminated panel, matte metal coat hooks"
+			},
+			"careNote": {
+				"ru": "Протирайте сухой салфеткой; избегайте длительного контакта с мокрой одеждой.",
+				"be": "Працірайце сухой сурвэткай; пазбягайце працяглага кантакту з мокрым адзеннем.",
+				"en": "Wipe dry after hanging wet coats."
+			},
+			"swatches": [
+				{
+					"id": "brownie-walnut",
+					"hex": "#7D5F46",
+					"name": {"ru": "Тёплый орех", "be": "Цёплы арэх", "en": "Warm walnut"}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		},
+		{
+			"id": "alfa-026",
+			"slug": "svetilnik-maxilight-nord",
+			"sku": "ALF-026",
+			"category": "lighting-decor",
+			"brand": "Maxilight / Svet-Opt",
+			"name": {
+				"ru": "Подвесной светильник Maxilight Nord",
+				"be": "Падвесны свяцільнік Maxilight Nord",
+				"en": "Maxilight Nord Pendant Lamp"
+			},
+			"shortDescription": {
+				"ru": "Современный потолочный светильник с мягким рассеянным светом для обеденной зоны или гостиной.",
+				"be": "Сучасны столевы свяцільнік з мяккім рассеяным святлом для абедзеннай зоны або гасцінай.",
+				"en": "Contemporary ceiling fixture casting warm diffused light over dining tables and lounge corners."
+			},
+			"description": {
+				"ru": "В салоне-магазине «Альфа» вместе с мебелью можно подобрать современное освещение от партнёра Maxilight / Svet-Opt. Светильник Nord формирует тёплый акцентный свет над обеденным столом или зоной отдыха.",
+				"be": "У салоне-краме «Альфа» разам з мэбляй можна падабраць сучаснае асвятленне ад партнёра Maxilight / Svet-Opt. Свяцільнік Nord стварае цёплае акцэнтнае святло над абедзенным сталом.",
+				"en": "Pair your furniture with curated lighting from our partner Maxilight / Svet-Opt. The Nord fixture delivers warm, glare-free illumination tailored to dining tables and living areas."
+			},
+			"priceByn": 195,
+			"priceFrom": true,
+			"availability": "in_stock",
+			"leadTimeDays": 2,
+			"images": [
+				"/images/products/svetilnik-nord.webp",
+				"/images/products/decor-mirror.webp"
+			],
+			"dimensions": {
+				"widthCm": 42,
+				"depthCm": 42,
+				"heightCm": 36,
+				"weightKg": 2.4
+			},
+			"materials": ["metal_glass"],
+			"materialSummary": {
+				"ru": "Окрашенный металл, матовый плафон, патрон E27 (LED)",
+				"be": "Афарбаваны метал, матавы плафон, патрон E27 (LED)",
+				"en": "Powder-coated metal, matte diffuser, E27 LED socket"
+			},
+			"careNote": {
+				"ru": "Перед протиранием отключите питание; очищайте сухой салфеткой из микрофибры.",
+				"be": "Перад праціраннем адключыце сілкаванне; ачышчайце сухой сурвэткай з мікрафібры.",
+				"en": "Switch off power before dusting with a dry microfibre cloth."
+			},
+			"swatches": [
+				{
+					"id": "warm-brass-black",
+					"hex": "#8F7C5D",
+					"name": {
+						"ru": "Латунь / Графит",
+						"be": "Латунь / Графіт",
+						"en": "Brass / Graphite"
+					}
+				}
+			],
+			"updatedAt": "2026-12-30T00:00:00.000Z"
+		}
+	]
+}
