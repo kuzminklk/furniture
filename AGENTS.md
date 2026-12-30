@@ -2,7 +2,7 @@
 
 ## Goal
 
-Maintain and extend the rebuilt website and Supply CMS for **Салон-магазин «Альфа»** (`mebel-alfa.by`, ЧТУП «Меркурий», УНП `500042786`, г. Волковыск, ул. Советская, 6). The application is a trilingual (`ru`, `be`, `en`) architectural furniture e-commerce storefront with a built-in Supply CMS (`/{locale}/admin`) created under the [Digital Belarus](https://digital-belarus.vercel.app/en) studio.
+Maintain and extend the rebuilt website and Supply CMS for **Салон-магазин «Альфа»** (`mebel-alfa.by`, ЧТУП «Меркурий», УНП `500042786`, г. Волковыск, ул. Советская, 6). The application is a trilingual (`ru`, `be`, `en`) architectural furniture e-commerce storefront with a built-in Supply CMS (`/{locale}/admin`) created under the [Digital Belarus](https://digital-belarus.by/en) studio.
 
 Never invent client reviews, store branches, Trade Registry numbers, unverified phone numbers or fake partner factories. All factual store details live in `src/lib/site.ts` and are sourced from `docs/content/source-data.md`.
 

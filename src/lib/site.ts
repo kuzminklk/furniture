@@ -26,7 +26,7 @@ export const site = {
 	},
 	studio: {
 		name: 'Digital Belarus',
-		url: 'https://digital-belarus.vercel.app/en',
+		url: 'https://digital-belarus.by/en',
 		founderUrl: 'https://kuzminklk.vercel.app/about',
 		repoUrl: 'https://github.com/kuzminklk/furniture',
 	},

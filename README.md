@@ -2,7 +2,7 @@
 
 ### Description
 
-«Салон-магазин „Альфа“» (`mebel-alfa.by`, ЧТУП «Меркурий», УНП `500042786`) is the rebuilt trilingual e-commerce website and built-in **Supply CMS** for a furniture showroom in Volkovysk, Belarus (`г. Волковыск, ул. Советская, 6`). Built from scratch by [Digital Belarus](https://digital-belarus.vercel.app/en) ([Daniel Kuzmin](https://kuzminklk.vercel.app/about)) to replace the legacy WordPress/WooCommerce storefront with a fast, transparent Next.js 16 architecture in Russian (`ru`), Belarusian (`be`) and English (`en`).
+«Салон-магазин „Альфа“» (`mebel-alfa.by`, ЧТУП «Меркурий», УНП `500042786`) is the rebuilt trilingual e-commerce website and built-in **Supply CMS** for a furniture showroom in Volkovysk, Belarus (`г. Волковыск, ул. Советская, 6`). Built from scratch by [Digital Belarus](https://digital-belarus.by/en) ([Daniel Kuzmin](https://kuzminklk.vercel.app/about)) to replace the legacy WordPress/WooCommerce storefront with a fast, transparent Next.js 16 architecture in Russian (`ru`), Belarusian (`be`) and English (`en`).
 
 All authentic showroom content was migrated from `mebel-alfa.by`: 26 real products across 7 clean categories (sofas & soft furniture, armchairs & chairs, bedrooms & beds, living rooms & modular suites, kitchens & dining, wardrobes & hallways, lighting & decor), exact BYN pricing where published, official Black Red White (BRW) brand section, 14 partner factories, real Halva (2 / 4 mo) and Karta Pokupok (4 mo) interest-free instalment terms, facade-care guides (AlbiCo, film MDF, HPL plastic), and verified Volkovysk showroom contact and legal details.
 
@@ -165,7 +165,7 @@ User-facing copy is Russian (`ru`), Belarusian (`be`) and English (`en`); code, 
 
 ## Credits
 
-Visual direction inspired by the [TYSHA Furniture E-commerce Website UI/UX Case Study](https://www.behance.net/gallery/259478911/TYSHA-Furniture-E-commerce-Website-UIUX-Case-Study) on Behance. Original furniture photography and real business content migrated from [mebel-alfa.by](https://mebel-alfa.by/) (Салон-магазин «Альфа», ЧТУП «Меркурий», г. Волковыск). Typefaces: Cormorant Garamond and Manrope (SIL Open Font License 1.1). Designed and engineered by [Digital Belarus](https://digital-belarus.vercel.app/en).
+Visual direction inspired by the [TYSHA Furniture E-commerce Website UI/UX Case Study](https://www.behance.net/gallery/259478911/TYSHA-Furniture-E-commerce-Website-UIUX-Case-Study) on Behance. Original furniture photography and real business content migrated from [mebel-alfa.by](https://mebel-alfa.by/) (Салон-магазин «Альфа», ЧТУП «Меркурий», г. Волковыск). Typefaces: Cormorant Garamond and Manrope (SIL Open Font License 1.1). Designed and engineered by [Digital Belarus](https://digital-belarus.by/en).
 
 ## License
 
